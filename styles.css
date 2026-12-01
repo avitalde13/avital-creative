@@ -819,3 +819,40 @@ a.brand { text-decoration: none; }
 .pc-shot.is-art img { object-position: center; }
 #work-filters[hidden], #work-grid[hidden] { display: none; }
 .work-head:has(#work-filters[hidden]) { margin-bottom: 1.2rem; }
+
+/* ===== project illustrations come alive (mini-video feel, no video files) ===== */
+.pc-shot.is-art img { animation: art-drift 9s ease-in-out infinite; transform-origin: 50% 55%; }
+.project-card:nth-child(3n+2) .pc-shot.is-art img { animation-delay: -3s; animation-duration: 10s; }
+.project-card:nth-child(3n+3) .pc-shot.is-art img { animation-delay: -6s; animation-duration: 11s; }
+@keyframes art-drift {
+  0%, 100% { transform: scale(1.04) translate(0, 0); }
+  33% { transform: scale(1.09) translate(-1.2%, -1.6%); }
+  66% { transform: scale(1.06) translate(1%, -0.6%); }
+}
+/* twinkling sparkles */
+.pc-shot.is-art::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(circle at 14% 22%, #fff 0 2.5px, transparent 4px),
+    radial-gradient(circle at 82% 18%, #fff 0 3px, transparent 5px),
+    radial-gradient(circle at 70% 78%, #fff 0 2px, transparent 3.5px),
+    radial-gradient(circle at 28% 74%, #fff 0 2px, transparent 3.5px),
+    radial-gradient(circle at 52% 10%, #fff 0 1.8px, transparent 3px);
+  animation: art-twinkle 2.6s ease-in-out infinite;
+}
+.project-card:nth-child(even) .pc-shot.is-art::before { animation-delay: -1.3s; }
+@keyframes art-twinkle { 0%, 100% { opacity: .9; } 50% { opacity: .15; } }
+/* soft light sweep */
+.pc-shot.is-art::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 45%; z-index: 1; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-18deg);
+  animation: art-shine 6s ease-in-out infinite;
+}
+.project-card:nth-child(3n+2) .pc-shot.is-art::after { animation-delay: -2s; }
+.project-card:nth-child(3n+3) .pc-shot.is-art::after { animation-delay: -4s; }
+@keyframes art-shine { 0%, 70% { left: -60%; } 100% { left: 130%; } }
+/* the animated SVG already moves on its own */
+.pc-shot.is-art img[src$=".svg"] { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .pc-shot.is-art img, .pc-shot.is-art::before, .pc-shot.is-art::after { animation: none !important; }
+}

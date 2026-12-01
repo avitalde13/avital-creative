@@ -209,7 +209,7 @@ window.SITE_CONFIG = {
     { title: { he: "אפליקציה למרפאה וטרינרית", en: "Vet clinic web app" }, year: "2024", screenshot: "assets/projects/clinic.jpg", art: true,
       desc: { he: "פרויקט גמר שנבנה יחד עם מרפאה אמיתית – מאפיון מול הצוות ועד מערכת עובדת.", en: "Final project built with a real clinic – from requirements to a working system." },
       stack: ["Full-Stack"], links: [] },
-    { title: { he: "FinalWebProject – אפליקציית ווב", en: "FinalWebProject – web app" }, year: "2024", icon: "🧩", hue: 300,
+    { title: { he: "FinalWebProject – אפליקציית ווב", en: "FinalWebProject – web app" }, year: "2024", screenshot: "assets/projects/finalweb.svg", art: true,
       desc: { he: "אפליקציית ווב Full-Stack עם צד לקוח ב־React ושרת נפרד, ארוזה ב־Docker.", en: "Full-stack web app with a React client and a separate server, packaged with Docker." },
       stack: ["React", "MUI", "Docker"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/FinalWebProject" }] },
     { title: { he: "TwoShop – יד שנייה לאנדרואיד", en: "TwoShop – second-hand Android app" }, year: "2024", screenshot: "assets/projects/twoshop.jpg", art: true,
