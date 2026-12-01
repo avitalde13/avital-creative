@@ -147,7 +147,7 @@
       const links = (p.links || []).map((l, i) =>
         `<a class="pl ${i === 0 ? "pl-main" : ""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t(l.label))} ↗</a>`).join("");
       return `<article class="project-card reveal" style="--d:${(k % 3) * 0.08}s">
-        <div class="pc-shot">${p.screenshot ? '<div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>' : ""}${cover}</div>
+        <div class="pc-shot${p.art ? " is-art" : ""}">${p.screenshot && !p.art ? '<div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>' : ""}${cover}</div>
         <div class="pc-body">
           <div class="pc-top"><h3>${esc(t(p.title))}</h3><span class="pc-year" dir="ltr">${esc(p.year || "")}</span></div>
           <p>${esc(t(p.desc))}</p>

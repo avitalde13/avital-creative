@@ -816,3 +816,4 @@ a.brand { text-decoration: none; }
   padding: .45rem .75rem; border-radius: 12px; background: rgba(255,255,255,.7); border: 1px solid transparent; transition: border-color .25s, transform .3s var(--ease), background .25s; }
 .examples a:hover { border-color: var(--rose); background: #fff; transform: translateX(-3px); }
 .examples a span { color: var(--rose-deep); }
+.pc-shot.is-art img { object-position: center; }
