@@ -200,7 +200,7 @@ window.SITE_CONFIG = {
   projects: [
     { title: { he: "האתר הזה – פורטפוליו קריאייטיב", en: "This site – creative portfolio" }, year: "2026", screenshot: "assets/projects/creative-portfolio.jpg",
       desc: { he: "אתר RTL בעברית עם דמות AI מדברת, סרטוני טיקטוק מוטמעים, סצנות Higgsfield וקורות חיים שמורידים כ־PDF.", en: "Hebrew RTL site with a talking AI host, embedded TikToks, Higgsfield scenes and a downloadable CV." },
-      stack: ["HTML", "CSS", "JS", "Higgsfield", "Claude"], links: [{ label: { he: "לאתר", en: "Live" }, url: "https://avitalde13.github.io/avital-creative/" }, { label: "GitHub", url: "https://github.com/avitalde13/avital-creative" }] },
+      stack: ["HTML", "CSS", "JS", "Higgsfield", "Claude"], links: [{ label: { he: "לאתר", en: "Live" }, url: "https://avital-creative.vercel.app/" }, { label: "GitHub", url: "https://github.com/avitalde13/avital-creative" }] },
     { title: { he: "פורטפוליו הייטק", en: "Tech portfolio" }, year: "2026", screenshot: "assets/projects/tech-portfolio.jpg",
       desc: { he: "אתר אישי כ־Forward Deployed Engineer: פרויקטים, ניסיון ומנחה AI בסרטון פתיחה.", en: "Personal site as a Forward Deployed Engineer: projects, experience and an AI host intro video." },
       stack: ["HTML", "CSS", "Vercel"], links: [{ label: { he: "לאתר", en: "Live" }, url: "https://avital-debachar.vercel.app/" }, { label: "GitHub", url: "https://github.com/avitalde13/portfolio" }] },
