@@ -47,9 +47,9 @@ window.SITE_CONFIG = {
     // הסרטונים שמתחלפים בטלפון שבהירו (9:16). אפשר poster בלבד, video בלבד או שניהם.
     // הסרטונים/תמונות שמתחלפים בטלפון שבהירו. fit: "contain" = תמונה רחבה, מוצגת במלואה מעל רקע מטושטש
     phoneReel: [
-      { poster: "assets/tiktok/tt-1.jpg", caption: { he: "🍠 אין על בטטה · 13.3K צפיות", en: "🍠 Sweet potato · 13.3K views" } },
+      { poster: "assets/tiktok/tt-1b.jpg", caption: { he: "🍠 אין על בטטה · 13.3K צפיות", en: "🍠 Sweet potato · 13.3K views" } },
       { poster: "assets/projects/greenlight.jpg", fit: "contain", caption: { he: "✅ Greenlight – מערכת אישורים", en: "✅ Greenlight – approvals app" } },
-      { poster: "assets/tiktok/hybrid-1.jpg", caption: { he: "🍇 UGC ל־Hybrid Israel", en: "🍇 UGC for Hybrid Israel" } },
+      { poster: "assets/tiktok/hybrid-1b.jpg", caption: { he: "🍇 UGC ל־Hybrid Israel", en: "🍇 UGC for Hybrid Israel" } },
       { poster: "assets/why/me-why-1.jpg", caption: { he: "🎨 קריאייטיב + טכני", en: "🎨 Creative + technical" } },
       { poster: "assets/projects/nook.jpg", fit: "contain", caption: { he: "☕ Nook Café – אתר ומשובים", en: "☕ Nook Café – site & feedback" } },
       { poster: "assets/tiktok/tt-2.jpg", caption: { he: "💖 תעשו טובה לעצמכם · 2.3K", en: "💖 Do yourself a favor · 2.3K" } },
@@ -75,10 +75,10 @@ window.SITE_CONFIG = {
       { value: "2.6K", label: { he: "לייקים", en: "likes" } },
     ],
     items: [
-      { id: "7668593855385701652", views: "13.3K", cover: "assets/tiktok/tt-1.jpg", caption: { he: "אין על בטטה 🍠", en: "Nothing beats sweet potato 🍠" } },
+      { id: "7668593855385701652", views: "13.3K", cover: "assets/tiktok/tt-1b.jpg", caption: { he: "אין על בטטה 🍠", en: "Nothing beats sweet potato 🍠" } },
       { id: "7682486979249966357", views: "2.3K", cover: "assets/tiktok/tt-2.jpg", caption: { he: "תעשו טובה לעצמכם 💖", en: "Do yourself a favor 💖" } },
       { id: "7662427694356876565", views: "2.1K", cover: "assets/tiktok/tt-3.jpg", caption: { he: "חשוב 📌", en: "Important 📌" } },
-      { id: "7651703594797845780", views: "2K", cover: "assets/tiktok/tt-4.jpg", caption: { he: "אימון כוח 💪🏻", en: "Strength training 💪🏻" } },
+      { id: "7651703594797845780", views: "2K", cover: "assets/tiktok/tt-4b.jpg", caption: { he: "אימון כוח 💪🏻", en: "Strength training 💪🏻" } },
     ],
   },
 
@@ -249,7 +249,7 @@ window.SITE_CONFIG = {
       },
       tags: { he: ["UGC", "רעיון וקונספט", "עיצוב", "צילום", "עריכה", "פרסומות ממומנות"], en: ["UGC", "Idea & concept", "Design", "Shoot", "Edit", "Paid ads"] },
       videos: [
-        { id: "7695329743255719189", views: "679", cover: "assets/tiktok/hybrid-1.jpg", caption: { he: "ועוד בטעם ענבים 🍇", en: "Grape flavor 🍇" } },
+        { id: "7695329743255719189", views: "679", cover: "assets/tiktok/hybrid-1b.jpg", caption: { he: "ועוד בטעם ענבים 🍇", en: "Grape flavor 🍇" } },
         { id: "7696816543660887317", views: "730", cover: "assets/tiktok/hybrid-2.jpg", caption: { he: "Hybrid Israel 🍏", en: "Hybrid Israel 🍏" } },
       ],
     },
