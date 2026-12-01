@@ -22,6 +22,7 @@ window.SITE_CONFIG = {
 
   nav: [
     { id: "about", label: { he: "עליי", en: "About" } },
+    { id: "why", label: { he: "למה אני", en: "Why me" } },
     { id: "services", label: { he: "מה אני עושה", en: "Services" } },
     { id: "work", label: { he: "עבודות", en: "Work" } },
     { id: "campaigns", label: { he: "קמפיינים", en: "Campaigns" } },
@@ -218,7 +219,7 @@ window.SITE_CONFIG = {
     { title: { he: "DevOps Basics – CI/CD", en: "DevOps Basics – CI/CD" }, year: "2025", screenshot: "assets/projects/cicd.jpg", art: true,
       desc: { he: "אפליקציית Node עם Docker, בדיקות ופייפליין פריסה אוטומטי ב־GitHub Actions.", en: "A Node app with Docker, tests and an automated GitHub Actions deploy pipeline." },
       stack: ["Docker", "GitHub Actions", "Node.js"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/devopsBasics" }] },
-    { title: { he: "Scrabble – משחק בצוות", en: "Scrabble – team game" }, year: "2023", icon: "🔤", hue: 45,
+    { title: { he: "Scrabble – משחק בצוות", en: "Scrabble – team game" }, year: "2023", screenshot: "assets/projects/scrabble.svg", art: true,
       desc: { he: "משחק סקראבל ב־Java שפותח בצוות של ארבעה.", en: "A Scrabble game in Java, built by a team of four." },
       stack: ["Java"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/avital-s-work" }] },
   ],

@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 672" width="1000" height="672">
+  <style>
+    .bob { animation: bob 3.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .bob2 { animation: bob 4.2s ease-in-out -1.4s infinite; transform-box: fill-box; transform-origin: center; }
+    .bob3 { animation: bob 3.2s ease-in-out -2.2s infinite; transform-box: fill-box; transform-origin: center; }
+    .drop { animation: drop 4.8s cubic-bezier(.5,0,.3,1) infinite; transform-box: fill-box; transform-origin: center; }
+    .steam { animation: steam 3s ease-in-out infinite; stroke-dasharray: 60; }
+    .steam2 { animation: steam 3s ease-in-out -1.5s infinite; stroke-dasharray: 60; }
+    .tw { animation: tw 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .tw:nth-child(2) { animation-delay: -.8s } .tw:nth-child(3) { animation-delay: -1.6s } .tw:nth-child(4) { animation-delay: -.4s }
+    .pop { animation: pop 4.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes bob { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-14px) rotate(4deg); } }
+    @keyframes drop {
+      0% { transform: translate(0,-90px) rotate(-14deg); opacity: 0; }
+      15% { opacity: 1; }
+      45%, 85% { transform: translate(0,0) rotate(0); opacity: 1; }
+      100% { transform: translate(0,0) rotate(0); opacity: 0; }
+    }
+    @keyframes pop { 0%, 42% { transform: scale(0); opacity: 0; } 50% { transform: scale(1.15); opacity: 1; } 60%, 85% { transform: scale(1); opacity: 1; } 100% { opacity: 0; } }
+    @keyframes steam { 0% { stroke-dashoffset: 60; opacity: 0; } 30% { opacity: .9; } 100% { stroke-dashoffset: -60; opacity: 0; } }
+    @keyframes tw { 0%,100% { opacity: .95; transform: scale(1); } 50% { opacity: .3; transform: scale(.6); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#F9D6DE"/><stop offset="1" stop-color="#F2BCC9"/>
+    </radialGradient>
+    <filter id="clay" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#B9788A" flood-opacity=".35"/>
+    </filter>
+    <filter id="claySm" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#9E6479" flood-opacity=".35"/>
+    </filter>
+    <linearGradient id="board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7DCE2"/><stop offset="1" stop-color="#EBC2CD"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8F0"/><stop offset="1" stop-color="#F2DFCF"/>
+    </linearGradient>
+    <linearGradient id="rack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C79A8A"/><stop offset="1" stop-color="#A57766"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9A9B7"/><stop offset="1" stop-color="#C98A9C"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFE8C6"/><stop offset="1" stop-color="#A3D196"/>
+    </linearGradient>
+    <linearGradient id="lav" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4D7F2"/><stop offset="1" stop-color="#C9B6E3"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1D9A4"/><stop offset="1" stop-color="#D2AE6A"/>
+    </linearGradient>
+    <!-- one clay letter tile -->
+    <g id="t">
+      <rect x="-30" y="-30" width="60" height="60" rx="13" fill="url(#tile)"/>
+      <rect x="-30" y="-30" width="60" height="60" rx="13" fill="none" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect width="1000" height="672" fill="url(#bg)"/>
+  <ellipse cx="500" cy="600" rx="380" ry="34" fill="#C98A9C" opacity=".18"/>
+
+  <!-- ===== board ===== -->
+  <g filter="url(#clay)">
+    <rect x="250" y="120" width="500" height="420" rx="40" fill="url(#board)"/>
+  </g>
+  <rect x="270" y="140" width="460" height="380" rx="28" fill="#FBEFF2" opacity=".55"/>
+  <!-- grid + premium squares -->
+  <g opacity=".55">
+    <g fill="none" stroke="#E2B6C2" stroke-width="2">
+      <path d="M270 216 H730 M270 292 H730 M270 368 H730 M270 444 H730"/>
+      <path d="M346 140 V520 M422 140 V520 M498 140 V520 M574 140 V520 M650 140 V520"/>
+    </g>
+    <rect x="272" y="142" width="72" height="72" rx="10" fill="url(#lav)"/>
+    <rect x="652" y="446" width="76" height="72" rx="10" fill="url(#lav)"/>
+    <rect x="652" y="142" width="76" height="72" rx="10" fill="url(#sage)"/>
+    <rect x="272" y="446" width="72" height="72" rx="10" fill="url(#sage)"/>
+  </g>
+  <!-- center star -->
+  <path d="M498 318 l8 20 l21 2 l-16 14 l5 21 l-18 -11 l-18 11 l5 -21 l-16 -14 l21 -2 z" fill="url(#gold)" opacity=".85"/>
+
+  <!-- ===== words on the board: JAVA (across) and TEAM (down), sharing the A ===== -->
+  <g font-family="Rubik, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#7A5560" text-anchor="middle">
+    <g filter="url(#claySm)">
+      <use href="#t" x="384" y="254"/><use href="#t" x="460" y="254"/><use href="#t" x="536" y="254"/><use href="#t" x="612" y="254"/>
+      <use href="#t" x="460" y="178"/><use href="#t" x="460" y="406"/>
+    </g>
+    <text x="384" y="265">J</text><text x="460" y="265">A</text><text x="536" y="265">V</text><text x="612" y="265">A</text>
+    <text x="460" y="189">T</text><text x="460" y="417">M</text>
+    <g font-size="11" font-weight="700" fill="#B9788A">
+      <text x="400" y="276">8</text><text x="476" y="276">1</text><text x="552" y="276">4</text><text x="628" y="276">1</text>
+      <text x="476" y="200">1</text><text x="476" y="428">3</text>
+    </g>
+  </g>
+  <!-- the E drops into place (completes T-E-A-M) -->
+  <g class="drop">
+    <g filter="url(#claySm)"><use href="#t" x="460" y="330"/></g>
+    <text x="460" y="341" font-family="Rubik, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#7A5560" text-anchor="middle">E</text>
+    <text x="476" y="352" font-family="Rubik, Arial, sans-serif" font-weight="700" font-size="11" fill="#B9788A" text-anchor="middle">1</text>
+  </g>
+  <!-- +points bubble pops when the word is completed -->
+  <g class="pop">
+    <rect x="512" y="300" width="74" height="40" rx="20" fill="url(#rose)" filter="url(#claySm)"/>
+    <text x="549" y="327" font-family="Rubik, Arial, sans-serif" font-weight="800" font-size="20" fill="#FFF8F2" text-anchor="middle">+24</text>
+  </g>
+
+  <!-- ===== tile rack in front ===== -->
+  <g filter="url(#clay)">
+    <path d="M330 520 h340 a14 14 0 0 1 13 18 l-10 34 a16 16 0 0 1 -15 12 h-316 a16 16 0 0 1 -15 -12 l-10 -34 a14 14 0 0 1 13 -18 z" fill="url(#rack)"/>
+  </g>
+  <g font-family="Rubik, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="26" fill="#7A5560" text-anchor="middle">
+    <g filter="url(#claySm)" transform="translate(0 0)">
+      <g transform="translate(392 506) scale(.82)"><use href="#t"/></g>
+      <g transform="translate(450 506) scale(.82)"><use href="#t"/></g>
+      <g transform="translate(508 506) scale(.82)"><use href="#t"/></g>
+      <g transform="translate(566 506) scale(.82)"><use href="#t"/></g>
+      <g transform="translate(624 506) scale(.82)"><use href="#t"/></g>
+    </g>
+    <text x="392" y="515">C</text><text x="450" y="515">O</text><text x="508" y="515">D</text><text x="566" y="515">E</text><text x="624" y="515">!</text>
+  </g>
+
+  <!-- ===== floating tiles ===== -->
+  <g class="bob" font-family="Rubik, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#7A5560" text-anchor="middle">
+    <g filter="url(#claySm)"><use href="#t" x="160" y="230"/></g><text x="160" y="241">W</text>
+  </g>
+  <g class="bob2" font-family="Rubik, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#7A5560" text-anchor="middle">
+    <g filter="url(#claySm)"><use href="#t" x="842" y="196"/></g><text x="842" y="207">S</text>
+  </g>
+  <g class="bob3" font-family="Rubik, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="30" fill="#7A5560" text-anchor="middle">
+    <g filter="url(#claySm)"><use href="#t" x="880" y="400"/></g><text x="880" y="411">Q</text>
+  </g>
+
+  <!-- ===== Java coffee cup with steam (a wink to the language) ===== -->
+  <g transform="translate(150 440)">
+    <path class="steam" d="M-8 -70 c -12 -14, 12 -24, 0 -40" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path class="steam2" d="M14 -70 c -12 -14, 12 -24, 0 -40" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <g filter="url(#claySm)">
+      <ellipse cx="4" cy="38" rx="62" ry="14" fill="#F3E2D6"/>
+      <path d="M-42 -46 h92 v52 a46 40 0 0 1 -92 0 z" fill="url(#rose)"/>
+      <path d="M50 -30 a20 20 0 0 1 0 40" fill="none" stroke="url(#rose)" stroke-width="12"/>
+      <ellipse cx="4" cy="-46" rx="46" ry="11" fill="#9C6B5C"/>
+      <path d="M-6 -48 c 6 -6, 14 -6, 20 0 c -6 4, -14 4, -20 0 z" fill="#F5E1D3" opacity=".85"/>
+    </g>
+  </g>
+
+  <!-- four little team hearts (team of four) -->
+  <g filter="url(#claySm)">
+    <path d="M820 540 c-14 -10,-18 -24,-8 -28 c6 -2,8 3,8 6 c0 -3,2 -8,8 -6 c10 4,6 18,-8 28z" fill="url(#rose)"/>
+    <path d="M858 552 c-14 -10,-18 -24,-8 -28 c6 -2,8 3,8 6 c0 -3,2 -8,8 -6 c10 4,6 18,-8 28z" fill="url(#lav)"/>
+    <path d="M896 540 c-14 -10,-18 -24,-8 -28 c6 -2,8 3,8 6 c0 -3,2 -8,8 -6 c10 4,6 18,-8 28z" fill="url(#sage)"/>
+    <path d="M934 552 c-14 -10,-18 -24,-8 -28 c6 -2,8 3,8 6 c0 -3,2 -8,8 -6 c10 4,6 18,-8 28z" fill="url(#gold)"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#FFFFFF" opacity=".95">
+    <path class="tw" d="M770 92 l7 18 l18 7 l-18 7 l-7 18 l-7 -18 l-18 -7 l18 -7 z"/>
+    <path class="tw" d="M200 110 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 z"/>
+    <path class="tw" d="M930 300 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 z"/>
+    <path class="tw" d="M80 330 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z"/>
+  </g>
+</svg>
