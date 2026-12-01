@@ -45,11 +45,18 @@ window.SITE_CONFIG = {
     ctaPrimary: { label: { he: "לצפייה בעבודות", en: "See my work" }, href: "#work" },
     ctaSecondary: { label: { he: "בואו נדבר", en: "Let's talk" }, href: "#contact" },
     // הסרטונים שמתחלפים בטלפון שבהירו (9:16). אפשר poster בלבד, video בלבד או שניהם.
+    // הסרטונים/תמונות שמתחלפים בטלפון שבהירו. fit: "contain" = תמונה רחבה, מוצגת במלואה מעל רקע מטושטש
     phoneReel: [
-      { poster: "", video: "", caption: { he: "ריל השקה ✨", en: "Launch reel ✨" }, hue: 340 },
-      { poster: "", video: "", caption: { he: "קמפיין כושר 💪", en: "Fitness campaign 💪" }, hue: 280 },
-      { poster: "", video: "", caption: { he: "UGC למותג 🎀", en: "Brand UGC 🎀" }, hue: 20 },
-      { poster: "", video: "", caption: { he: "מאחורי הקלעים 🎬", en: "Behind the scenes 🎬" }, hue: 120 },
+      { poster: "assets/tiktok/tt-1.jpg", caption: { he: "🍠 אין על בטטה · 13.3K צפיות", en: "🍠 Sweet potato · 13.3K views" } },
+      { poster: "assets/projects/greenlight.jpg", fit: "contain", caption: { he: "✅ Greenlight – מערכת אישורים", en: "✅ Greenlight – approvals app" } },
+      { poster: "assets/tiktok/hybrid-1.jpg", caption: { he: "🍇 UGC ל־Hybrid Israel", en: "🍇 UGC for Hybrid Israel" } },
+      { poster: "assets/why/me-why-1.jpg", caption: { he: "🎨 קריאייטיב + טכני", en: "🎨 Creative + technical" } },
+      { poster: "assets/projects/nook.jpg", fit: "contain", caption: { he: "☕ Nook Café – אתר ומשובים", en: "☕ Nook Café – site & feedback" } },
+      { poster: "assets/tiktok/tt-2.jpg", caption: { he: "💖 תעשו טובה לעצמכם · 2.3K", en: "💖 Do yourself a favor · 2.3K" } },
+      { poster: "assets/projects/creative-portfolio.jpg", fit: "contain", caption: { he: "✨ האתר הזה", en: "✨ This website" } },
+      { poster: "assets/projects/clinic.jpg", fit: "contain", caption: { he: "🐾 אפליקציה למרפאה וטרינרית", en: "🐾 Vet clinic app" } },
+      { poster: "assets/tiktok/tt-3.jpg", caption: { he: "📌 חשוב · 2.1K צפיות", en: "📌 Important · 2.1K views" } },
+      { poster: "assets/projects/launchpad.jpg", fit: "contain", caption: { he: "🚀 Launchpad – אונבורדינג", en: "🚀 Launchpad – onboarding" } },
     ],
   },
 

@@ -60,7 +60,13 @@
     const slides = C.hero.phoneReel;
     const screen = $("#phone-screen");
     const prog = $("#phone-progress");
-    screen.innerHTML = slides.map((s) => `<div class="phone-slide">${media916(s, { autoplay: true })}<p class="phone-caption">${esc(t(s.caption))}</p></div>`).join("");
+    screen.innerHTML = slides.map((s, k) => {
+      const lazy = k > 1 ? ' loading="lazy"' : "";
+      const media = s.fit === "contain" && s.poster
+        ? `<div class="media-916 fit-contain"><img class="bg-blur" src="${esc(s.poster)}" alt=""${lazy}><img class="fg" src="${esc(s.poster)}" alt=""${lazy}></div>`
+        : media916(s, { autoplay: true });
+      return `<div class="phone-slide">${media}<p class="phone-caption">${esc(t(s.caption))}</p></div>`;
+    }).join("");
     prog.innerHTML = slides.map(() => "<span><i></i></span>").join("");
     const nodes = $$(".phone-slide", screen), bars = $$("span", prog);
     let i = 0;
