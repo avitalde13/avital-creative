@@ -85,7 +85,7 @@ window.SITE_CONFIG = {
   /* ---------------- ABOUT ---------------- */
   about: {
     title: { he: "עליי", en: "About me" },
-    photo: "assets/host/me-poster.jpg", // הדמות התלת־ממדית שלך (אפשר להחליף לתמונה אמיתית, יחס 4:5)
+    photo: "assets/host/me-smile.jpg", // הדמות התלת־ממדית שלך (אפשר להחליף לתמונה אמיתית, יחס 4:5)
     paragraphs: [
       {
         he: "אני יוצרת תוכן קריאייטיבית עם **תואר B.Sc. במדעי המחשב** — מה שאומר שאני לא רק יודעת מה נראה טוב, אלא גם מבינה מה קורה מאחורי הקלעים: אלגוריתמים, פלטפורמות וקוד.",
@@ -105,6 +105,12 @@ window.SITE_CONFIG = {
       },
     ],
     highlights: [], // התגיות מתחת לטקסט הוסרו
+    // תמונות קטנות בסגנון פולרואיד מתחת לפסקה על התואר (מוצגות אחרי הפסקה הראשונה)
+    photos: [
+      { src: "assets/photos/graduation.jpg", alt: { he: "אביטל על הבמה בטקס הענקת התארים 2025 עם תעודת B.Sc.", en: "Avital on stage at the 2025 graduation with her B.Sc. diploma" }, caption: { he: "טקס הענקת תארים 2025 🎓", en: "Graduation 2025 🎓" } },
+      { src: "assets/photos/photo3.jpg", alt: { he: "אביטל בגלימה ובכובע עם תעודת מדעי המחשב", en: "Avital in cap and gown with her CS diploma" }, caption: { he: "B.Sc. מדעי המחשב ✨", en: "B.Sc. Computer Science ✨" } },
+      { src: "assets/photos/desk.jpg", alt: { he: "אביטל מחייכת ליד הלפטופ", en: "Avital smiling next to her laptop" }, caption: { he: "מהתואר – לקוד 💻", en: "From degree to code 💻" } },
+    ],
   },
 
   /* ---------------- SERVICES ---------------- */
@@ -346,7 +352,7 @@ window.SITE_CONFIG = {
     name: { he: "אביטל", en: "Avital" },
     label: { he: "זאת אני 👋", en: "It's me 👋" },
     hint: { he: "היי, אני אביטל! לחצו ואספר לכם על עצמי 🎀", en: "Hi, I'm Avital! Tap and I'll tell you about myself 🎀" },
-    poster: "assets/host/me-poster.jpg",
+    poster: "assets/host/me-smile.jpg",
     chapters: [
       {
         label: { he: "מי אני?", en: "Who am I?" },

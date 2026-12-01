@@ -94,7 +94,11 @@
     const p = $("#about-photo");
     p.innerHTML = C.about.photo ? `<img src="${esc(C.about.photo)}" alt="${esc(t(C.brand.name))}" loading="lazy">` : "A";
     const rich = (txt) => esc(txt).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); // **מודגש**
-    $("#about-text").innerHTML = C.about.paragraphs.map((x, k) => `<p class="reveal" style="--d:${k * 0.1}s">${rich(t(x))}</p>`).join("");
+    const paras = C.about.paragraphs.map((x, k) => `<p class="reveal" style="--d:${k * 0.1}s">${rich(t(x))}</p>`);
+    const photos = (C.about.photos || []).length ? `<div class="degree-photos reveal">${C.about.photos.map((ph, k) =>
+      `<figure class="polaroid" style="--r:${[-4, 2.5, -1.5][k % 3]}deg"><img src="${esc(ph.src)}" alt="${esc(t(ph.alt))}" loading="lazy" decoding="async"><figcaption>${esc(t(ph.caption))}</figcaption></figure>`).join("")}</div>` : "";
+    paras.splice(1, 0, photos); // right after the paragraph that mentions the degree
+    $("#about-text").innerHTML = paras.join("");
     $("#about-highlights").hidden = !C.about.highlights?.length;
     $("#about-highlights").innerHTML = C.about.highlights.map((h) => `<li><span aria-hidden="true">${h.icon}</span>${esc(t(h.label))}</li>`).join("");
   }
