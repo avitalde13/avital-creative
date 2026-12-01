@@ -904,3 +904,4 @@ a.brand { text-decoration: none; }
 #stats[hidden] { display: none; }
 .campaign-feature + #stats[hidden] + .brands-title { margin-top: 3.5rem; }
 #brands[hidden], .brands-title[hidden] { display: none; }
+.footer-inner { justify-content: center; }
