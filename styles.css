@@ -931,3 +931,14 @@ a.brand { text-decoration: none; }
   .polaroid { width: calc((100% - 1rem) / 3); padding: 5px 5px 7px; }
   .polaroid figcaption { font-size: .64rem; }
 }
+
+/* host bubble: always show the smiling still until the video actually plays */
+.host-still {
+  position: absolute; inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); border-radius: inherit; z-index: 1;
+  object-fit: cover; object-position: 50% 30%; transform: scale(1.45); transform-origin: 50% 33%;
+  transition: opacity .35s; pointer-events: none; clip-path: inset(0 round 50%);
+}
+.host:not(.open) .host-bubble video { object-position: 50% 30%; }
+.host.is-playing .host-still, .host.open .host-still { opacity: 0; }
+.host-bubble { overflow: hidden; }
+.host-reopen img { object-position: 50% 30%; transform: scale(1.3); }

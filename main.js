@@ -393,6 +393,7 @@
     v.pause(); hostAudio.pause();
     hostIdx = k;
     v.poster = ch.poster || H.poster || "";
+    const still = $("#host-still"); if (still && (H.poster || ch.poster)) still.src = ch.poster || H.poster;
     v.src = ch.video;
     v.muted = !!ch.audio;
     v.loop = !!ch.audio;
