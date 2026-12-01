@@ -87,6 +87,14 @@ window.SITE_CONFIG = {
         he: "בעברי קצינת חינוך בצה״ל: הובלתי אנשים, למדתי להפוך צורך של לקוח לרעיון ברור ולנהל תהליכים יצירתיים מהבריף ועד המסירה.",
         en: "As a former IDF Education Officer I led people, learned to turn a client's need into a clear idea, and drove creative processes from brief to delivery.",
       },
+      {
+        he: "את האהבה שלי לכושר הפכתי לכלי שיווקי: התוכן שאני מצלמת בחדר הכושר הוא אמיתי ומדבר לקהל אמיתי — ומשם הגיעו גם שיתופי הפעולה עם מותגים כמו Hybrid Israel, שבהם הכושר הפך לבמה לפרסום ולבניית מותג.",
+        en: "I turned my love of fitness into a marketing tool: the content I film at the gym is real and speaks to a real audience — which led to brand collaborations like Hybrid Israel, where fitness became a stage for advertising and brand building.",
+      },
+      {
+        he: "התנסיתי בהרבה עולמות — חינוך והדרכה, פיתוח ובדיקות תוכנה, יצירת תוכן — ובכולם החוט המקשר היה זהה: יצירתיות שפוגשת טכנולוגיה, ואיך שתיהן משתלבות בחיים שלנו, שהפכו לטכנולוגיים מתמיד. זה בדיוק המקום שבו אני רוצה להיות, ואני מגיעה אליו עם המון תשוקה ומוטיבציה.",
+        en: "I've worked across many worlds — education and training, software development and QA, content creation — and the common thread was always the same: creativity meeting technology, and how both shape our increasingly tech-driven lives. That's exactly where I want to be, and I bring a lot of passion and drive to it.",
+      },
     ],
     highlights: [
       { icon: "🎓", label: { he: "B.Sc. מדעי המחשב", en: "B.Sc. Computer Science" } },
