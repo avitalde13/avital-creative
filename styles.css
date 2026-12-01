@@ -914,3 +914,4 @@ a.brand { text-decoration: none; }
 .phone-caption { background: linear-gradient(to top, rgba(43,30,40,.55), transparent); padding: 18px 10px 6px; margin-inline: -16px; padding-inline: 16px; bottom: 0; inset-inline: 16px; }
 #about-highlights[hidden] { display: none; }
 #about-text strong { font-weight: 800; color: var(--rose-deep); background: linear-gradient(transparent 62%, rgba(246,217,220,.9) 62%); padding: 0 .15em; }
+.photo-frame img { object-position: 50% 18%; transform: scale(1.12); transform-origin: 50% 25%; }
