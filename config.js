@@ -1,0 +1,376 @@
+/* =====================================================================
+   CONFIG — כל התוכן של האתר במקום אחד.
+   ---------------------------------------------------------------------
+   • כל טקסט כתוב כ־{ he: "...", en: "..." }. אם אין צורך באנגלית —
+     אפשר לכתוב פשוט מחרוזת אחת, והיא תוצג בשתי השפות.
+   • מדיה: שימי קבצים בתיקייה assets/ ועדכני את הנתיבים.
+     - video: קובץ mp4 קצר (מומלץ ‎< 3MB, ‎720×1280, בלי סאונד)
+     - poster: תמונת תצוגה ‎9:16 (jpg/webp)
+     אם אין poster — יוצג רקע צבעוני כ־placeholder.
+   • קישורים: עדכני את כל ה־URLs בחלק contact.
+   ===================================================================== */
+
+window.SITE_CONFIG = {
+  defaultLang: "he", // "he" | "en"
+  showLangToggle: true,
+
+  brand: {
+    name: { he: "אביטל דה‑בכר", en: "Avital De‑Bachar" }, // מקף "לא שביר" כדי שהשם לא יישבר באמצע
+    shortName: { he: "אביטל", en: "Avital" },
+    location: { he: "ירושלים, ישראל", en: "Jerusalem, Israel" },
+  },
+
+  nav: [
+    { id: "about", label: { he: "עליי", en: "About" } },
+    { id: "services", label: { he: "מה אני עושה", en: "Services" } },
+    { id: "work", label: { he: "עבודות", en: "Work" } },
+    { id: "campaigns", label: { he: "קמפיינים", en: "Campaigns" } },
+    { id: "tiktok", label: { he: "טיקטוק", en: "TikTok" } },
+    { id: "contact", label: { he: "צור קשר", en: "Contact" } },
+    { href: "cv.html", label: { he: "קורות חיים", en: "CV" }, highlight: true }, // עמוד נפרד
+  ],
+
+  /* ---------------- HERO ---------------- */
+  hero: {
+    eyebrow: { he: "היי, אני", en: "Hi, I'm" },
+    tagline: {
+      he: "Social Media Creative | עורכת וידאו | בניית אתרים ותוכן בעזרת AI",
+      en: "Social Media Creative | Video Editor | AI-powered Websites & Content",
+    },
+    line: {
+      he: "מחברת בין יצירתיות לטכנולוגיה – קריאייטיב עם מוח של מתכנתת",
+      en: "Bridging creativity and technology – a creative with a programmer's brain",
+    },
+    ctaPrimary: { label: { he: "לצפייה בעבודות", en: "See my work" }, href: "#work" },
+    ctaSecondary: { label: { he: "בואו נדבר", en: "Let's talk" }, href: "#contact" },
+    // הסרטונים שמתחלפים בטלפון שבהירו (9:16). אפשר poster בלבד, video בלבד או שניהם.
+    phoneReel: [
+      { poster: "", video: "", caption: { he: "ריל השקה ✨", en: "Launch reel ✨" }, hue: 340 },
+      { poster: "", video: "", caption: { he: "קמפיין כושר 💪", en: "Fitness campaign 💪" }, hue: 280 },
+      { poster: "", video: "", caption: { he: "UGC למותג 🎀", en: "Brand UGC 🎀" }, hue: 20 },
+      { poster: "", video: "", caption: { he: "מאחורי הקלעים 🎬", en: "Behind the scenes 🎬" }, hue: 120 },
+    ],
+  },
+
+  /* ---------------- TIKTOK — הסרטונים הכי נצפים ----------------
+     מוצג מיד אחרי ההירו. לחיצה על כרטיס מנגנת את הסרטון בנגן הרשמי של טיקטוק.
+     להחלפה: id = המספר שבסוף הקישור לסרטון, cover = תמונת שער ב־assets/tiktok, views = מספר הצפיות. */
+  tiktok: {
+    kicker: { he: "מהטיקטוק שלי", en: "From my TikTok" },
+    title: { he: "הסרטונים הכי נצפים שלי", en: "My most-viewed videos" },
+    subtitle: { he: "תוכן אמיתי, קהל אמיתי — לחצו על סרטון כדי לצפות", en: "Real content, real audience — tap a video to watch" },
+    handle: "@avitalde",
+    profile: "https://www.tiktok.com/@avitalde",
+    cta: { he: "לכל הסרטונים בטיקטוק", en: "See all on TikTok" },
+    stats: [
+      { value: "13.3K", label: { he: "צפיות בסרטון המוביל", en: "views on top video" } },
+      { value: "2.6K", label: { he: "לייקים", en: "likes" } },
+    ],
+    items: [
+      { id: "7668593855385701652", views: "13.3K", cover: "assets/tiktok/tt-1.jpg", caption: { he: "אין על בטטה 🍠", en: "Nothing beats sweet potato 🍠" } },
+      { id: "7682486979249966357", views: "2.3K", cover: "assets/tiktok/tt-2.jpg", caption: { he: "תעשו טובה לעצמכם 💖", en: "Do yourself a favor 💖" } },
+      { id: "7662427694356876565", views: "2.1K", cover: "assets/tiktok/tt-3.jpg", caption: { he: "חשוב 📌", en: "Important 📌" } },
+      { id: "7651703594797845780", views: "2K", cover: "assets/tiktok/tt-4.jpg", caption: { he: "אימון כוח 💪🏻", en: "Strength training 💪🏻" } },
+    ],
+  },
+
+  /* ---------------- ABOUT ---------------- */
+  about: {
+    title: { he: "עליי", en: "About me" },
+    photo: "", // לדוגמה: "assets/avital.jpg" (יחס 4:5 מומלץ)
+    paragraphs: [
+      {
+        he: "אני יוצרת תוכן קריאייטיבית עם תואר B.Sc. במדעי המחשב — מה שאומר שאני לא רק יודעת מה נראה טוב, אלא גם מבינה מה קורה מאחורי הקלעים: אלגוריתמים, פלטפורמות וקוד.",
+        en: "I'm a creative content creator with a B.Sc. in Computer Science — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
+      },
+      {
+        he: "בעברי קצינת חינוך בצה״ל: הובלתי אנשים, למדתי להפוך צורך של לקוח לרעיון ברור ולנהל תהליכים יצירתיים מהבריף ועד המסירה.",
+        en: "As a former IDF Education Officer I led people, learned to turn a client's need into a clear idea, and drove creative processes from brief to delivery.",
+      },
+    ],
+    highlights: [
+      { icon: "🎓", label: { he: "B.Sc. מדעי המחשב", en: "B.Sc. Computer Science" } },
+      { icon: "🎖️", label: { he: "קצינת חינוך לשעבר", en: "Former IDF Education Officer" } },
+      { icon: "📍", label: { he: "ירושלים", en: "Jerusalem" } },
+    ],
+  },
+
+  /* ---------------- SERVICES ---------------- */
+  services: {
+    title: { he: "מה אני עושה", en: "What I do" },
+    items: [
+      {
+        icon: "💡",
+        tint: "blush",
+        title: { he: "תוכן וסושיאל", en: "Content & Social" },
+        text: {
+          he: "קונספטים, הוקים, תסריטים ולוחות תוכן — אסטרטגיה שמתורגמת לתוכן שאנשים באמת עוצרים בשבילו.",
+          en: "Concepts, hooks, scripts and content calendars — strategy translated into content people actually stop for.",
+        },
+        tags: { he: ["קונספטים", "הוקים", "תסריטים", "לוח תוכן"], en: ["Concepts", "Hooks", "Scripts", "Calendars"] },
+        examples: [
+          { text: { he: "״אין על בטטה 🍠״ – 13.3K צפיות", en: "“Nothing beats sweet potato” – 13.3K views" }, url: "https://www.tiktok.com/@avitalde/video/7668593855385701652" },
+          { text: { he: "סדרת UGC ל־Hybrid Israel", en: "UGC series for Hybrid Israel" }, url: "#campaigns" },
+          { text: { he: "״תעשו טובה לעצמכם 💖״ – 2.3K", en: "“Do yourself a favor” – 2.3K" }, url: "https://www.tiktok.com/@avitalde/video/7682486979249966357" },
+          { text: { he: "תוכן כושר ולייפסטייל בטיקטוק", en: "Fitness & lifestyle on TikTok" }, url: "https://www.tiktok.com/@avitalde" },
+        ],
+      },
+      {
+        icon: "🎬",
+        tint: "lavender",
+        title: { he: "עריכת וידאו", en: "Video Editing" },
+        text: {
+          he: "רילס, טיקטוק ושורטס — קצב, כתוביות, סאונד ומעברים שמחזיקים את הצופה עד השנייה האחרונה.",
+          en: "Reels, TikTok and Shorts — pacing, captions, sound and transitions that hold viewers to the last second.",
+        },
+        tags: { he: ["Reels", "TikTok", "Shorts"], en: ["Reels", "TikTok", "Shorts"] },
+        examples: [
+          { text: { he: "״חשוב 📌״ – 2.1K צפיות", en: "“Important” – 2.1K views" }, url: "https://www.tiktok.com/@avitalde/video/7662427694356876565" },
+          { text: { he: "״אימון כוח 💪🏻״ – 2K צפיות", en: "“Strength training” – 2K views" }, url: "https://www.tiktok.com/@avitalde/video/7651703594797845780" },
+          { text: { he: "״ועוד בטעם ענבים 🍇״ – Hybrid", en: "“Grape flavor” – Hybrid" }, url: "https://www.tiktok.com/@avitalde/video/7695329743255719189" },
+          { text: { he: "סרטוני הדמות באתר הזה (AI)", en: "This site's AI character videos" }, url: "#why" },
+        ],
+      },
+      {
+        icon: "✨",
+        tint: "sage",
+        title: { he: "בניית אתרים עם AI", en: "AI-built Websites" },
+        text: {
+          he: "עם תואר במדעי המחשב אני בונה אתרים לעומק — מבינה את הקוד ואת מה שקורה מאחורי הקלעים, ויודעת לתחזק ולשדרג אותם לאורך זמן. במקביל אני מנחה ומפעילה את כלי ה־AI המתקדמים, כמו Claude ו־Higgsfield, כדי להגיע מהבריף לאתר חי, מעוצב ומהיר — בזמן שיא.",
+          en: "With a B.Sc. in Computer Science I build websites in depth — I understand the code and what happens under the hood, and I can maintain and upgrade them over time. I also direct today's leading AI tools, like Claude and Higgsfield, to go from brief to a fast, beautiful live site in record time.",
+        },
+        tags: { he: ["B.Sc. מדעי המחשב", "בנייה ותחזוקה לעומק", "Claude", "Higgsfield", "דפי נחיתה"], en: ["B.Sc. Computer Science", "In-depth build & maintenance", "Claude", "Higgsfield", "Landing pages"] },
+        examples: [
+          { text: { he: "האתר הזה", en: "This site" }, url: "#top" },
+          { text: { he: "פורטפוליו הייטק", en: "Tech portfolio" }, url: "https://avital-debachar.vercel.app/" },
+          { text: { he: "Greenlight – אישורים ורכש", en: "Greenlight – approvals" }, url: "https://github.com/avitalde13/greenlight" },
+          { text: { he: "Nook Café – בית קפה", en: "Nook Café" }, url: "https://github.com/avitalde13/nook-cafe" },
+          { text: { he: "Launchpad – אונבורדינג", en: "Launchpad – onboarding" }, url: "#projects-wrap" },
+          { text: { he: "Homly – נדל״ן", en: "Homly – real estate" }, url: "#projects-wrap" },
+          { text: { he: "מרפאה וטרינרית", en: "Vet clinic app" }, url: "#projects-wrap" },
+          { text: { he: "TwoShop – אנדרואיד", en: "TwoShop – Android" }, url: "https://github.com/avitalde13/2Shop" },
+        ],
+      },
+    ],
+  },
+
+  /* ---------------- WORK ---------------- */
+  work: {
+    title: { he: "עבודות נבחרות", en: "Selected work" },
+    filters: [
+      { id: "all", label: { he: "הכל", en: "All" } },
+      { id: "video", label: { he: "וידאו", en: "Video" } },
+      { id: "campaign", label: { he: "קמפיינים", en: "Campaigns" } },
+      { id: "site", label: { he: "אתרים ופרויקטים", en: "Sites & projects" } },
+    ],
+    // type: "video" (כרטיס 9:16) או "site" (כרטיס אתר עם צילום מסך)
+    // tags: לאילו טאבים הכרטיס שייך (video / campaign / site)
+    items: [
+      { type: "video", tags: ["video", "campaign"], title: { he: "קמפיין תוספי תזונה", en: "Supplements campaign" }, client: "FitBrand", views: "48K", poster: "", video: "", link: "", hue: 340 },
+      { type: "video", tags: ["video"], title: { he: "ריל טרנד — הוק ב־1 שנייה", en: "Trend reel — 1-sec hook" }, client: "Personal", views: "27K", poster: "", video: "", link: "", hue: 275 },
+      { type: "video", tags: ["video", "campaign"], title: { he: "UGC — מוצר טיפוח", en: "UGC — skincare product" }, client: "GlowCo", views: "15K", poster: "", video: "", link: "", hue: 15 },
+      { type: "video", tags: ["video"], title: { he: "מאחורי הקלעים של צילום", en: "Shoot BTS" }, client: "Personal", views: "9.8K", poster: "", video: "", link: "", hue: 200 },
+      { type: "video", tags: ["video", "campaign"], title: { he: "Unboxing — שיתוף פעולה", en: "Unboxing — collab" }, client: "BrandBox", views: "21K", poster: "", video: "", link: "", hue: 310 },
+      { type: "video", tags: ["video"], title: { he: "טיפ ב־15 שניות", en: "15-second tip" }, client: "Personal", views: "12K", poster: "", video: "", link: "", hue: 255 },
+    ],
+  },
+
+  /* ---------------- PROJECTS — אתרים ופרויקטים (מוצגים בעבודות, בטאב "אתרים ופרויקטים") ----------------
+     screenshot = תמונת תצוגה (אם ריק – נוצרת קובייה מעוצבת עם icon ו־hue)
+     links = כפתורים בכרטיס: [{ label, url }] */
+  projects: [
+    { title: { he: "האתר הזה – פורטפוליו קריאייטיב", en: "This site – creative portfolio" }, year: "2026", screenshot: "assets/projects/creative-portfolio.jpg",
+      desc: { he: "אתר RTL בעברית עם דמות AI מדברת, סרטוני טיקטוק מוטמעים, סצנות Higgsfield וקורות חיים שמורידים כ־PDF.", en: "Hebrew RTL site with a talking AI host, embedded TikToks, Higgsfield scenes and a downloadable CV." },
+      stack: ["HTML", "CSS", "JS", "Higgsfield", "Claude"], links: [{ label: { he: "לאתר", en: "Live" }, url: "https://avitalde13.github.io/avital-creative/" }, { label: "GitHub", url: "https://github.com/avitalde13/avital-creative" }] },
+    { title: { he: "פורטפוליו הייטק", en: "Tech portfolio" }, year: "2026", screenshot: "assets/projects/tech-portfolio.jpg",
+      desc: { he: "אתר אישי כ־Forward Deployed Engineer: פרויקטים, ניסיון ומנחה AI בסרטון פתיחה.", en: "Personal site as a Forward Deployed Engineer: projects, experience and an AI host intro video." },
+      stack: ["HTML", "CSS", "Vercel"], links: [{ label: { he: "לאתר", en: "Live" }, url: "https://avital-debachar.vercel.app/" }, { label: "GitHub", url: "https://github.com/avitalde13/portfolio" }] },
+    { title: { he: "Greenlight – אישורים ורכש לארגונים", en: "Greenlight – approvals & purchasing" }, year: "2026", icon: "✅", hue: 140,
+      desc: { he: "בקשות רכש, הוצאות וחופשות בשרשרת אישורים של עד 5 שלבים, מנוע סיכונים מבוסס Claude, תקציבים והתראות.", en: "Purchase, expense and time-off requests through up to 5 approval steps, a Claude risk engine, budgets and alerts." },
+      stack: ["Node.js", "Express", "PostgreSQL", "Claude API"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/greenlight" }] },
+    { title: { he: "Nook Café – אתר ומערכת משובים", en: "Nook Café – site & feedback" }, year: "2026", icon: "☕", hue: 30,
+      desc: { he: "שעות פתיחה חיות, תפריט עם תגיות תזונה, משוב בקוד QR עם תמונות ודשבורד מאובטח לבעלים.", en: "Live opening hours, a tagged menu, QR feedback with photos and a secure owner dashboard." },
+      stack: ["Express", "Postgres", "Railway"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/nook-cafe" }] },
+    { title: { he: "Launchpad – פלטפורמת אונבורדינג", en: "Launchpad – onboarding platform" }, year: "2026", icon: "🚀", hue: 270,
+      desc: { he: "פלטפורמה מרובת דיירים לקליטת מהנדסים חדשים לצוותים.", en: "A multi-tenant onboarding platform for engineering teams." },
+      stack: ["Next.js", "Prisma", "Auth.js", "TypeScript"], links: [], note: { he: "ריפו פרטי", en: "Private repo" } },
+    { title: { he: "Homly – מרקטפלייס נדל״ן", en: "Homly – real-estate marketplace" }, year: "2023–2024", icon: "🏡", hue: 200,
+      desc: { he: "אתר לקנייה ולהשכרה של נכסים עם ממשק משתמש מעוצב.", en: "Buy and rent properties, with a polished UI." },
+      stack: ["React", "TypeScript", "MUI"], links: [] },
+    { title: { he: "אפליקציה למרפאה וטרינרית", en: "Vet clinic web app" }, year: "2024", icon: "🐾", hue: 330,
+      desc: { he: "פרויקט גמר שנבנה יחד עם מרפאה אמיתית – מאפיון מול הצוות ועד מערכת עובדת.", en: "Final project built with a real clinic – from requirements to a working system." },
+      stack: ["Full-Stack"], links: [] },
+    { title: { he: "FinalWebProject – אפליקציית ווב", en: "FinalWebProject – web app" }, year: "2024", icon: "🧩", hue: 300,
+      desc: { he: "אפליקציית ווב Full-Stack עם צד לקוח ב־React ושרת נפרד, ארוזה ב־Docker.", en: "Full-stack web app with a React client and a separate server, packaged with Docker." },
+      stack: ["React", "MUI", "Docker"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/FinalWebProject" }] },
+    { title: { he: "TwoShop – יד שנייה לאנדרואיד", en: "TwoShop – second-hand Android app" }, year: "2024", icon: "🛍️", hue: 10,
+      desc: { he: "אפליקציה לקנייה ומכירה של פריטי יד שנייה, עם פרופילים, פוסטים ומפת מודעות.", en: "Buy and sell second-hand items, with profiles, posts and a listings map." },
+      stack: ["Kotlin", "Android"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/2Shop" }] },
+    { title: { he: "DevOps Basics – CI/CD", en: "DevOps Basics – CI/CD" }, year: "2025", icon: "⚙️", hue: 180,
+      desc: { he: "אפליקציית Node עם Docker, בדיקות ופייפליין פריסה אוטומטי ב־GitHub Actions.", en: "A Node app with Docker, tests and an automated GitHub Actions deploy pipeline." },
+      stack: ["Docker", "GitHub Actions", "Node.js"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/devopsBasics" }] },
+    { title: { he: "Scrabble – משחק בצוות", en: "Scrabble – team game" }, year: "2023", icon: "🔤", hue: 45,
+      desc: { he: "משחק סקראבל ב־Java שפותח בצוות של ארבעה.", en: "A Scrabble game in Java, built by a team of four." },
+      stack: ["Java"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/avital-s-work" }] },
+  ],
+
+  /* ---------------- CAMPAIGNS ---------------- */
+  campaigns: {
+    title: { he: "קמפיינים ושיתופי פעולה", en: "Campaigns & collaborations" },
+    // שיתוף הפעולה המוביל: Hybrid Israel. הסרטונים נטענים בנגן של טיקטוק בלחיצה
+    featured: {
+      label: { he: "שיתוף פעולה", en: "Collaboration" },
+      brand: "Hybrid Israel",
+      logo: "assets/brands/hybrid-israel-logo.jpg",
+      brandLink: "https://www.tiktok.com/@hybrid.israel",
+      title: { he: "Hybrid Israel — תוספי תזונה לכושר", en: "Hybrid Israel — fitness supplements" },
+      text: {
+        he: "סדרת סרטוני UGC למותג Hybrid Israel: קונספט, צילום בחדר הכושר ועריכה — תוכן אותנטי שמציג את הקריאטין בתוך שגרת אימון אמיתית, בטעמים, בהומור ובקצב של טיקטוק.",
+        en: "A UGC video series for Hybrid Israel: concept, gym shoot and edit — authentic content showing their creatine inside a real workout routine, with flavor, humor and TikTok pacing.",
+      },
+      tags: { he: ["UGC", "קונספט", "צילום", "עריכה", "טיקטוק"], en: ["UGC", "Concept", "Shoot", "Edit", "TikTok"] },
+      videos: [
+        { id: "7695329743255719189", views: "679", cover: "assets/tiktok/hybrid-1.jpg", caption: { he: "ועוד בטעם ענבים 🍇", en: "Grape flavor 🍇" } },
+        { id: "7696816543660887317", views: "730", cover: "assets/tiktok/hybrid-2.jpg", caption: { he: "Hybrid Israel 🍏", en: "Hybrid Israel 🍏" } },
+      ],
+    },
+    stats: [
+      { value: 50, suffix: "K+", label: { he: "צפיות בקמפיין", en: "Campaign views" } },
+      { value: 10, suffix: "+", label: { he: "מותגים ששלחו מוצרים", en: "Brands sent products" } },
+      { value: 100, suffix: "+", label: { he: "סרטונים שנערכו", en: "Videos edited" } },
+      { value: 8, suffix: "%", label: { he: "אחוז מעורבות ממוצע", en: "Avg. engagement" } },
+    ],
+    statsNote: { he: "עשרות אלפי צפיות אורגניות", en: "Tens of thousands of organic views" },
+    brandsTitle: { he: "מותגים ששיתפו איתי פעולה", en: "Brands I've worked with" },
+    // logo: נתיב לתמונה (png/svg שקוף). אם ריק — יוצג שם המותג.
+    brands: [
+      { name: "Hybrid Israel", logo: "assets/brands/hybrid-israel-logo.jpg", link: "https://www.tiktok.com/@hybrid.israel" },
+      // מותגים לדוגמה – להחליף במותגים האמיתיים ששלחו לך מוצרים (או למחוק)
+      { name: "FitBrand", logo: "" },
+      { name: "GlowCo", logo: "" },
+      { name: "BrandBox", logo: "" },
+      { name: "Studio Flow", logo: "" },
+      { name: "Sweet Spot", logo: "" },
+    ],
+  },
+
+  /* ---------------- WHY ME ---------------- */
+  why: {
+    title: { he: "למה אני", en: "Why me" },
+    // כל קלף: סצנה מונפשת של נוגה (נוצרה ב־Higgsfield). poster = תמונה, video = לופ קצר בלי סאונד
+    items: [
+      { icon: "🧠", poster: "assets/why/me-why-1.jpg", video: "", title: { he: "קריאייטיב + טכני", en: "Creative + technical" }, text: { he: "חשיבה יצירתית עם הבנה עמוקה של פלטפורמות, אלגוריתמים וקוד.", en: "Creative thinking with a deep understanding of platforms, algorithms and code." } },
+      { icon: "🤖", poster: "assets/why/me-why-2.jpg", video: "", title: { he: "עבודה AI-native", en: "AI-native workflow" }, text: { he: "יודעת להנחות את כלי ה־AI ולהוציא מהם את המקסימום — Claude לקוד ולתוכן, Higgsfield לווידאו ולתמונות. יותר רעיונות, יותר גרסאות, פחות זמן.", en: "I know how to direct AI tools and get the most out of them — Claude for code and copy, Higgsfield for video and images. More ideas, more versions, less time." } },
+      { icon: "💬", poster: "assets/why/me-why-3.jpg", video: "", title: { he: "תקשורת ברורה", en: "Clear communication" }, text: { he: "מבינה מה אתם צריכים, מציגה רעיון ברור ומעדכנת לאורך כל הדרך.", en: "I understand what you need, pitch a clear idea and keep you updated all the way." } },
+      { icon: "⚡", poster: "assets/why/me-why-4.jpg", video: "", title: { he: "מסירה מהירה", en: "Fast delivery" }, text: { he: "תהליך מסודר מהבריף למסירה — בלי לרדוף אחריי.", en: "A tidy process from brief to delivery — no chasing needed." } },
+    ],
+  },
+
+  /* ---------------- TOOLS ---------------- */
+  tools: {
+    title: { he: "הכלים שבהם אני משתמשת", en: "Tools I use" },
+    // כל כלי מוצג כקובייה עם הלוגו שלו. logo = קובץ ב־assets/tools (אם ריק — יוצגו ראשי תיבות).
+    // use = מה אני עושה בכלי (שורה קטנה מתחת לשם)
+    items: [
+      { name: "CapCut", logo: "assets/tools/capcut.png", use: { he: "עריכת רילס", en: "Reels editing" } },
+      { name: "Premiere Pro", logo: "assets/tools/premiere.svg", use: { he: "עריכה מקצועית", en: "Pro editing" } },
+      { name: "Canva", logo: "assets/tools/canva.svg", use: { he: "עיצוב גרפי", en: "Design" } },
+      { name: "ChatGPT", logo: "assets/tools/chatgpt.svg", use: { he: "רעיונות ותסריטים", en: "Ideas & scripts" } },
+      { name: "Claude", logo: "assets/tools/claude.svg", use: { he: "קוד ותוכן", en: "Code & copy" } },
+      { name: "Higgsfield", logo: "assets/tools/higgsfield.png", use: { he: "וידאו AI", en: "AI video" } },
+      { name: "Midjourney", logo: "assets/tools/midjourney.svg", use: { he: "תמונות AI", en: "AI images" } },
+      { name: "Wix", logo: "assets/tools/wix.svg", use: { he: "אתרים", en: "Websites" } },
+      { name: "Webflow", logo: "assets/tools/webflow.svg", use: { he: "אתרים", en: "Websites" } },
+      { name: "HTML", logo: "assets/tools/html.svg", use: { he: "קוד", en: "Code" } },
+      { name: "CSS", logo: "assets/tools/css.svg", use: { he: "עיצוב בקוד", en: "Styling" } },
+      { name: "JavaScript", logo: "assets/tools/javascript.svg", use: { he: "אינטראקציה", en: "Interactivity" } },
+    ],
+  },
+
+  /* ---------------- CONTACT ---------------- */
+  contact: {
+    title: { he: "בואו נדבר", en: "Let's talk" },
+    subtitle: {
+      he: "יש לכם מוצר, מותג או רעיון? ספרו לי ואחזור אליכם תוך 24 שעות.",
+      en: "Got a product, brand or idea? Tell me and I'll get back to you within 24 hours.",
+    },
+    // שלושת הכפתורים הגדולים במרכז
+    email: "avitalde14@gmail.com",
+    phone: "054-333-4067", // כך זה יוצג באתר
+    phoneIntl: "+972543334067", // לחיוג מהטלפון
+    whatsapp: "972543334067", // מספר בפורמט בינלאומי, בלי + ובלי מקפים
+    whatsappMessage: { he: "היי אביטל, הגעתי מהאתר שלך 🙂", en: "Hi Avital, I found you through your website 🙂" },
+    // אייקונים קטנים מתחת. קישור ריק = האייקון לא מוצג
+    instagram: "",
+    tiktok: "https://www.tiktok.com/@avitalde",
+    linkedin: "https://www.linkedin.com/in/avital-debachar",
+    github: "https://github.com/avitalde13",
+    labels: {
+      whatsapp: { he: "וואטסאפ", en: "WhatsApp" },
+      whatsappSub: { he: "הכי מהיר לתפוס אותי", en: "Fastest way to reach me" },
+      email: { he: "מייל", en: "Email" },
+      phone: { he: "טלפון", en: "Phone" },
+      or: { he: "או השאירו הודעה כאן", en: "Or leave a message here" },
+    },
+    // כדי שהטופס ישלח בלי לפתוח את תוכנת המייל: צרי טופס חינמי ב־formspree.io
+    // והדביקי כאן את הכתובת (למשל "https://formspree.io/f/abcdwxyz").
+    // אם ריק — הטופס יפתח מייל מוכן לשליחה.
+    formEndpoint: "",
+    form: {
+      name: { he: "שם", en: "Name" },
+      email: { he: "אימייל", en: "Email" },
+      message: { he: "ספרו לי על הפרויקט", en: "Tell me about your project" },
+      submit: { he: "שליחה", en: "Send" },
+      sending: { he: "שולחת…", en: "Sending…" },
+      success: { he: "תודה! ההודעה נשלחה ואחזור אלייך בקרוב 💌", en: "Thanks! Your message was sent 💌" },
+      error: { he: "משהו השתבש — אפשר לשלוח לי ישירות בוואטסאפ או במייל.", en: "Something went wrong — please reach me on WhatsApp or email." },
+    },
+    whatsappLabel: { he: "וואטסאפ", en: "WhatsApp" },
+  },
+
+  /* ---------------- AI HOST (הדמות המדברת) ----------------
+     בועה צפה בפינת המסך: גרסת תלת־ממד של אביטל, שמציגה את עצמה בגוף ראשון.
+     הסרטון מושתק ומתנגן בלולאה; הקול מגיע מקובץ audio נפרד (ElevenLabs דרך Higgsfield; גרסת כרמית: me-voice-N.m4a).
+     כדי להחליף לקול שלך: הקליטי 3 קטעים קצרים, שימי ב־assets/host ועדכני את audio. */
+  host: {
+    enabled: true,
+    name: { he: "אביטל", en: "Avital" },
+    label: { he: "זאת אני 👋", en: "It's me 👋" },
+    hint: { he: "היי, אני אביטל! לחצו ואספר לכם על עצמי 🎀", en: "Hi, I'm Avital! Tap and I'll tell you about myself 🎀" },
+    poster: "assets/host/me-poster.jpg",
+    chapters: [
+      {
+        label: { he: "מי אני?", en: "Who am I?" },
+        video: "assets/host/host-me.mp4", // סרטון אחד של הדמות, מתנגן בלולאה מתחת לקול
+        audio: "assets/host/me-eleven-1.m4a",
+        transcript: { he: "היי! אני אביטל דה־בכר מירושלים – יוצרת תוכן, עורכת וידאו ובונה אתרים עם AI. קריאייטיב עם מוח של מתכנתת!", en: "Hi! I'm Avital De-Bachar from Jerusalem. I create content, edit videos and build websites with AI. In short? A creative with a programmer's brain." },
+      },
+      {
+        label: { he: "הדרך שלי", en: "My story" },
+        video: "assets/host/host-me.mp4",
+        audio: "assets/host/me-eleven-2.m4a",
+        transcript: { he: "יש לי תואר במדעי המחשב, עבדתי במובילאיי, והייתי קצינת חינוך – אז אני יודעת להוביל ולהפוך רעיון למציאות.", en: "I hold a B.Sc. in Computer Science, worked in software QA at Mobileye, and before that I was an IDF Education Officer — so I know how to lead people and turn ideas into real things." },
+      },
+      {
+        label: { he: "מה אני עושה", en: "What I do" },
+        video: "assets/host/host-me.mp4",
+        audio: "assets/host/me-eleven-3.m4a",
+        transcript: { he: "היום אני מחברת יצירתיות וטכנולוגיה: רילס, קמפיינים ואתרים שעובדים. רוצים לעבוד איתי? גללו למטה ותגידו היי!", en: "Today I bridge creativity and tech: scroll-stopping reels, brand campaigns like Hybrid, and websites that work. Want to work with me? Scroll down and say hi!" },
+      },
+    ],
+  },
+
+  footer: {
+    copyright: { he: "© אביטל דה-בכר", en: "© Avital De-Bachar" },
+    madeWith: { he: "נבנה באהבה ו־AI ✨", en: "Built with love & AI ✨" },
+  },
+
+  ui: {
+    views: { he: "צפיות", en: "views" },
+    visitSite: { he: "לאתר", en: "Visit site" },
+    placeholder: { he: "כאן יופיע הסרטון", en: "Your video here" },
+    placeholderSite: { he: "צילום מסך של האתר", en: "Website screenshot" },
+    skip: { he: "דילוג לתוכן", en: "Skip to content" },
+    menu: { he: "תפריט", en: "Menu" },
+  },
+};

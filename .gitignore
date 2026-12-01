@@ -1,0 +1,13 @@
+# local tooling
+.claude/
+.DS_Store
+
+# earlier versions of the AI character, kept locally but not used by the site
+assets/host/host-1.mp4
+assets/host/host-2.mp4
+assets/host/host-3.mp4
+assets/host/host-poster.jpg
+assets/host/vo-*.mp3
+assets/why/why-*.mp4
+assets/why/why-*.jpg
+assets/brands/hybrid-israel.jpg
