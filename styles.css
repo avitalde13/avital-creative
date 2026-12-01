@@ -856,3 +856,48 @@ a.brand { text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   .pc-shot.is-art img, .pc-shot.is-art::before, .pc-shot.is-art::after { animation: none !important; }
 }
+
+/* ===== hero buttons: equal, balanced pair ===== */
+.hero-ctas { display: inline-grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; width: min(100%, 440px); }
+.hero-ctas .btn {
+  position: relative; overflow: hidden; height: 58px; padding: 0 .55rem 0 1.4rem; gap: .9rem;
+  justify-content: space-between; font-size: 1.02rem; letter-spacing: .01em; border-radius: 999px;
+}
+.hero-ctas .cta-label { flex: 1; text-align: center; }
+.hero-ctas .cta-icon {
+  width: 42px; height: 42px; flex: none; border-radius: 50%; display: grid; place-items: center;
+  transition: transform .45s var(--ease), background .3s;
+}
+.hero-ctas .cta-icon svg { width: 19px; height: 19px; }
+/* primary: rose gradient, gold hairline, shine */
+.hero-ctas .btn-primary {
+  background: linear-gradient(135deg, #C98A9C 0%, var(--rose-deep) 50%, #9E6479 100%);
+  box-shadow: 0 14px 30px -12px rgba(142,86,112,.75), inset 0 1px 0 rgba(255,255,255,.35), 0 0 0 1px rgba(201,168,106,.55);
+}
+.hero-ctas .btn-primary .cta-icon { background: rgba(255,255,255,.22); color: #fff; }
+.hero-ctas .btn-primary::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 35%; left: -50%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-20deg);
+  animation: cta-shine 4.5s ease-in-out infinite;
+}
+@keyframes cta-shine { 0%, 65% { left: -50%; } 100% { left: 130%; } }
+/* secondary: frosted glass with the same shape */
+.hero-ctas .btn-ghost {
+  background: rgba(255,255,255,.62); color: var(--plum); border: 1px solid rgba(216,167,177,.9);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 10px 24px -14px rgba(74,59,71,.35);
+}
+.hero-ctas .btn-ghost .cta-icon { background: var(--blush); color: var(--rose-deep); }
+.hero-ctas .btn:hover { transform: translateY(-3px); }
+.hero-ctas .btn-primary:hover .cta-icon { transform: translateY(3px); background: rgba(255,255,255,.32); }
+.hero-ctas .btn-ghost:hover { background: #fff; }
+.hero-ctas .btn-ghost:hover .cta-icon { transform: rotate(-12deg) scale(1.08); }
+@media (max-width: 860px) {
+  .hero-ctas { width: 100%; max-width: 440px; margin-inline: auto; }
+  .hero-ctas .btn { flex: none; }
+}
+@media (max-width: 420px) {
+  .hero-ctas { gap: .6rem; }
+  .hero-ctas .btn { height: 52px; padding: 0 .4rem 0 .9rem; font-size: .95rem; gap: .4rem; }
+  .hero-ctas .cta-icon { width: 36px; height: 36px; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-ctas .btn-primary::after { animation: none; } }
