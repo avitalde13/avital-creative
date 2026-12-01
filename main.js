@@ -93,7 +93,9 @@
   function renderAbout() {
     const p = $("#about-photo");
     p.innerHTML = C.about.photo ? `<img src="${esc(C.about.photo)}" alt="${esc(t(C.brand.name))}" loading="lazy">` : "A";
-    $("#about-text").innerHTML = C.about.paragraphs.map((x, k) => `<p class="reveal" style="--d:${k * 0.1}s">${esc(t(x))}</p>`).join("");
+    const rich = (txt) => esc(txt).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); // **מודגש**
+    $("#about-text").innerHTML = C.about.paragraphs.map((x, k) => `<p class="reveal" style="--d:${k * 0.1}s">${rich(t(x))}</p>`).join("");
+    $("#about-highlights").hidden = !C.about.highlights?.length;
     $("#about-highlights").innerHTML = C.about.highlights.map((h) => `<li><span aria-hidden="true">${h.icon}</span>${esc(t(h.label))}</li>`).join("");
   }
 

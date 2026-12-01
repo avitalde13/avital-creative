@@ -88,8 +88,8 @@ window.SITE_CONFIG = {
     photo: "", // לדוגמה: "assets/avital.jpg" (יחס 4:5 מומלץ)
     paragraphs: [
       {
-        he: "אני יוצרת תוכן קריאייטיבית עם תואר B.Sc. במדעי המחשב — מה שאומר שאני לא רק יודעת מה נראה טוב, אלא גם מבינה מה קורה מאחורי הקלעים: אלגוריתמים, פלטפורמות וקוד.",
-        en: "I'm a creative content creator with a B.Sc. in Computer Science — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
+        he: "אני יוצרת תוכן קריאייטיבית עם **תואר B.Sc. במדעי המחשב** — מה שאומר שאני לא רק יודעת מה נראה טוב, אלא גם מבינה מה קורה מאחורי הקלעים: אלגוריתמים, פלטפורמות וקוד.",
+        en: "I'm a creative content creator with a **B.Sc. in Computer Science** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
       },
       {
         he: "בעברי קצינת חינוך בצה״ל: הובלתי אנשים, למדתי להפוך צורך של לקוח לרעיון ברור ולנהל תהליכים יצירתיים מהבריף ועד המסירה.",
@@ -104,11 +104,7 @@ window.SITE_CONFIG = {
         en: "I've worked across many worlds — education and training, software development and QA, content creation — and the common thread was always the same: creativity meeting technology, and how both shape our increasingly tech-driven lives. That's exactly where I want to be, and I bring a lot of passion and drive to it.",
       },
     ],
-    highlights: [
-      { icon: "🎓", label: { he: "B.Sc. מדעי המחשב", en: "B.Sc. Computer Science" } },
-      { icon: "🎖️", label: { he: "קצינת חינוך לשעבר", en: "Former IDF Education Officer" } },
-      { icon: "📍", label: { he: "ירושלים", en: "Jerusalem" } },
-    ],
+    highlights: [], // התגיות מתחת לטקסט הוסרו
   },
 
   /* ---------------- SERVICES ---------------- */
