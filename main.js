@@ -213,11 +213,14 @@
     logo.hidden = !F.logo;
     if (F.logo) { logo.href = F.brandLink || "#"; logo.innerHTML = `<img src="${esc(F.logo)}" alt="${esc(F.brand || "")}">`; }
     $("#campaign-tags").innerHTML = (t(F.tags) || []).map((x) => `<span>${esc(x)}</span>`).join("");
+    $("#stats").hidden = !C.campaigns.stats?.length;
     $("#stats").innerHTML = C.campaigns.stats.map((s, k) => `
       <div class="stat reveal" style="--d:${k * 0.1}s">
         <span class="stat-num" data-count="${s.value}" data-suffix="${esc(s.suffix || "")}">0${esc(s.suffix || "")}</span>
         <p class="stat-label">${esc(t(s.label))}</p>
       </div>`).join("");
+    const showBrands = C.campaigns.showBrands !== false && C.campaigns.brands?.length;
+    $("#brands").hidden = !showBrands; $(".brands-title").hidden = !showBrands;
     $("#brands").innerHTML = C.campaigns.brands.map((b) => {
       const inner = b.logo ? `<img src="${esc(b.logo)}" alt="${esc(b.name)}" loading="lazy">` : esc(b.name);
       return b.link

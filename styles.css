@@ -901,3 +901,6 @@ a.brand { text-decoration: none; }
   .hero-ctas .cta-icon { width: 36px; height: 36px; }
 }
 @media (prefers-reduced-motion: reduce) { .hero-ctas .btn-primary::after { animation: none; } }
+#stats[hidden] { display: none; }
+.campaign-feature + #stats[hidden] + .brands-title { margin-top: 3.5rem; }
+#brands[hidden], .brands-title[hidden] { display: none; }

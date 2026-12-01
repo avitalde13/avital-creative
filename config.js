@@ -244,13 +244,9 @@ window.SITE_CONFIG = {
         { id: "7696816543660887317", views: "730", cover: "assets/tiktok/hybrid-2.jpg", caption: { he: "Hybrid Israel 🍏", en: "Hybrid Israel 🍏" } },
       ],
     },
-    stats: [
-      { value: 50, suffix: "K+", label: { he: "צפיות בקמפיין", en: "Campaign views" } },
-      { value: 10, suffix: "+", label: { he: "מותגים ששלחו מוצרים", en: "Brands sent products" } },
-      { value: 100, suffix: "+", label: { he: "סרטונים שנערכו", en: "Videos edited" } },
-      { value: 8, suffix: "%", label: { he: "אחוז מעורבות ממוצע", en: "Avg. engagement" } },
-    ],
+    stats: [], // הקוביות של המספרים הוסרו; להחזרה: [{ value: 50, suffix: "K+", label: { he: "...", en: "..." } }]
     statsNote: { he: "עשרות אלפי צפיות אורגניות", en: "Tens of thousands of organic views" },
+    showBrands: false, // true = להציג שוב את פס "מותגים ששיתפו איתי פעולה"
     brandsTitle: { he: "מותגים ששיתפו איתי פעולה", en: "Brands I've worked with" },
     // logo: נתיב לתמונה (png/svg שקוף). אם ריק — יוצג שם המותג.
     brands: [
