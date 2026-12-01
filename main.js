@@ -159,6 +159,11 @@
   }
 
   function applyFilter(animate = true) {
+    if (C.work.showVideoGrid === false) {
+      $("#work-filters").hidden = true; $("#work-grid").hidden = true;
+      const pw = $("#projects-wrap"); if (pw) pw.hidden = false;
+      return;
+    }
     $$(".filter-btn").forEach((b) => b.setAttribute("aria-selected", b.dataset.filter === activeFilter));
     $$(".work-card").forEach((c) => {
       const show = activeFilter === "all" || c.dataset.tags.split(" ").includes(activeFilter);

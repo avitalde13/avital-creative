@@ -817,3 +817,5 @@ a.brand { text-decoration: none; }
 .examples a:hover { border-color: var(--rose); background: #fff; transform: translateX(-3px); }
 .examples a span { color: var(--rose-deep); }
 .pc-shot.is-art img { object-position: center; }
+#work-filters[hidden], #work-grid[hidden] { display: none; }
+.work-head:has(#work-filters[hidden]) { margin-bottom: 1.2rem; }

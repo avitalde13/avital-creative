@@ -118,7 +118,7 @@ window.SITE_CONFIG = {
         tags: { he: ["קונספטים", "הוקים", "תסריטים", "לוח תוכן"], en: ["Concepts", "Hooks", "Scripts", "Calendars"] },
         examples: [
           { text: { he: "״אין על בטטה 🍠״ – 13.3K צפיות", en: "“Nothing beats sweet potato” – 13.3K views" }, url: "https://www.tiktok.com/@avitalde/video/7668593855385701652" },
-          { text: { he: "סדרת UGC ל־Hybrid Israel", en: "UGC series for Hybrid Israel" }, url: "#campaigns" },
+          { text: { he: "סרטוני UGC ל־Hybrid Israel – שימשו בפרסומות ממומנות", en: "UGC for Hybrid Israel – used in paid ads" }, url: "#campaigns" },
           { text: { he: "״תעשו טובה לעצמכם 💖״ – 2.3K", en: "“Do yourself a favor” – 2.3K" }, url: "https://www.tiktok.com/@avitalde/video/7682486979249966357" },
           { text: { he: "תוכן כושר ולייפסטייל בטיקטוק", en: "Fitness & lifestyle on TikTok" }, url: "https://www.tiktok.com/@avitalde" },
         ],
@@ -164,6 +164,7 @@ window.SITE_CONFIG = {
 
   /* ---------------- WORK ---------------- */
   work: {
+    showVideoGrid: false, // true = להחזיר את טאבי הסינון ואת כרטיסי הווידאו
     title: { he: "עבודות נבחרות", en: "Selected work" },
     filters: [
       { id: "all", label: { he: "הכל", en: "All" } },
@@ -233,10 +234,10 @@ window.SITE_CONFIG = {
       brandLink: "https://www.tiktok.com/@hybrid.israel",
       title: { he: "Hybrid Israel — תוספי תזונה לכושר", en: "Hybrid Israel — fitness supplements" },
       text: {
-        he: "סדרת סרטוני UGC למותג Hybrid Israel: קונספט, צילום בחדר הכושר ועריכה — תוכן אותנטי שמציג את הקריאטין בתוך שגרת אימון אמיתית, בטעמים, בהומור ובקצב של טיקטוק.",
-        en: "A UGC video series for Hybrid Israel: concept, gym shoot and edit — authentic content showing their creatine inside a real workout routine, with flavor, humor and TikTok pacing.",
+        he: "יצרתי, צילמתי וערכתי בעצמי סדרת סרטוני UGC למותג Hybrid Israel — והמותג השתמש בהם בפרסומות הממומנות שלו. חשבתי וחיברתי את הכול מקצה לקצה: הרעיון, העיצוב, הצילום והיצירתיות — תוכן אותנטי שמציג את הקריאטין בתוך שגרת אימון אמיתית, בהומור ובקצב של טיקטוק.",
+        en: "I created, filmed and edited a UGC video series for Hybrid Israel — and the brand used it in its paid ads. I conceived and tied together everything end to end: the idea, the design, the shoot and the creative — authentic content showing their creatine inside a real workout routine, with humor and TikTok pacing.",
       },
-      tags: { he: ["UGC", "קונספט", "צילום", "עריכה", "טיקטוק"], en: ["UGC", "Concept", "Shoot", "Edit", "TikTok"] },
+      tags: { he: ["UGC", "רעיון וקונספט", "עיצוב", "צילום", "עריכה", "פרסומות ממומנות"], en: ["UGC", "Idea & concept", "Design", "Shoot", "Edit", "Paid ads"] },
       videos: [
         { id: "7695329743255719189", views: "679", cover: "assets/tiktok/hybrid-1.jpg", caption: { he: "ועוד בטעם ענבים 🍇", en: "Grape flavor 🍇" } },
         { id: "7696816543660887317", views: "730", cover: "assets/tiktok/hybrid-2.jpg", caption: { he: "Hybrid Israel 🍏", en: "Hybrid Israel 🍏" } },
