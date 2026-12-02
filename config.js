@@ -93,7 +93,7 @@ window.SITE_CONFIG = {
         en: "I'm a creative content creator with a **B.Sc. in Computer Science** and a **graphic design course at Studio B6** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
       },
       {
-        he: "בעברי **קצינת חינוך בצה״ל**: פיתחנו **אסטרטגיה לקידום ההכנה לצה״ל בבתי הספר**, וקידמתי אותה בפגישות עם **ראשי ערים ומחלקות בעיריות** בערי אזור המרכז. שם למדתי להוביל אנשים, להציג רעיון מול מקבלי החלטות, להפוך צורך לתוכנית ברורה ולנהל תהליך מהרעיון ועד הביצוע.",
+        he: "בעברי **קצינת חינוך בצה״ל**: **פיתחנו אסטרטגיה לקידום ההכנה לצה״ל בבתי הספר, וקידמתי אותה בפגישות עם ראשי ערים ומחלקות בעיריות** בערי אזור המרכז. שם למדתי להוביל אנשים, להציג רעיון מול מקבלי החלטות, להפוך צורך לתוכנית ברורה ולנהל תהליך מהרעיון ועד הביצוע.",
         en: "As a former **IDF Education Officer** I helped build a **strategy to promote pre-army preparation in schools** and advanced it in meetings with **mayors and municipal departments** across central Israel. There I learned to lead people, pitch ideas to decision-makers, turn a need into a clear plan and drive a process from idea to execution.",
       },
       {
