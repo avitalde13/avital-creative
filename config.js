@@ -316,6 +316,10 @@ window.SITE_CONFIG = {
     phoneIntl: "+972543334067", // לחיוג מהטלפון
     whatsapp: "972543334067", // מספר בפורמט בינלאומי, בלי + ובלי מקפים
     whatsappMessage: { he: "היי אביטל, הגעתי מהאתר שלך 🙂", en: "Hi Avital, I found you through your website 🙂" },
+    // נושא ופתיחה שממולאים מראש כשלוחצים על המייל
+    emailSubject: { he: "פנייה מהאתר שלך", en: "Message from your website" },
+    emailBody: { he: "היי אביטל,\n\n", en: "Hi Avital,\n\n" },
+    copied: { phone: { he: "המספר הועתק 📋 אפשר לחייג או לשלוח וואטסאפ", en: "Number copied 📋" }, email: { he: "פותחת הודעה חדשה ✉️ (המייל גם הועתק)", en: "Opening a new email ✉️ (address copied too)" } },
     // אייקונים קטנים מתחת. קישור ריק = האייקון לא מוצג
     instagram: "",
     tiktok: "https://www.tiktok.com/@avitalde",

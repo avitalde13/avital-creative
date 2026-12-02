@@ -1057,3 +1057,11 @@ html[dir="ltr"] .hero-cv:hover .cv-go { transform: translateX(3px); }
 .about-host.has-played .ah-caption { display: block; }
 .ah-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; margin-top: 1rem; }
 .ah-chips .host-chip { font-size: .9rem; padding: .3rem .9rem; }
+
+/* small "copied" note for the phone / email buttons */
+.copy-toast {
+  position: fixed; bottom: 1.5rem; left: 50%; z-index: 90; transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
+  padding: .7rem 1.2rem; border-radius: 999px; background: var(--plum); color: var(--cream); font-weight: 500; box-shadow: var(--shadow-lift);
+  transition: opacity .3s, transform .3s var(--ease);
+}
+.copy-toast.show { opacity: 1; transform: translate(-50%, 0); }

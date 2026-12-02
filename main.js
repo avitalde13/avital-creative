@@ -325,7 +325,7 @@
     const L = c.labels;
     const tiles = [
       c.whatsapp && { k: "whatsapp", href: `https://wa.me/${c.whatsapp}?text=${encodeURIComponent(t(c.whatsappMessage))}`, title: t(L.whatsapp), sub: t(L.whatsappSub), ext: true },
-      c.email && { k: "email", href: `mailto:${c.email}`, title: t(L.email), sub: c.email },
+      c.email && { k: "email", href: `mailto:${c.email}?subject=${encodeURIComponent(t(c.emailSubject) || "")}&body=${encodeURIComponent(t(c.emailBody) || "")}`, title: t(L.email), sub: c.email },
       c.phone && { k: "phone", href: `tel:${c.phoneIntl || c.phone}`, title: t(L.phone), sub: c.phone },
     ].filter(Boolean);
     $("#contact-main").innerHTML = tiles.map((x) => `
@@ -340,6 +340,20 @@
       ["linkedin", c.linkedin, "LinkedIn"],
       ["github", c.github, "GitHub"],
     ].filter(([, href]) => href);
+    // on a computer a phone link does nothing, so copy the number; the email also gets copied as a fallback
+    const toast = (msg) => {
+      let n = $("#copy-toast");
+      if (!n) { n = document.createElement("div"); n.id = "copy-toast"; n.className = "copy-toast"; n.setAttribute("role", "status"); document.body.append(n); }
+      n.textContent = msg; n.classList.add("show"); clearTimeout(n._t); n._t = setTimeout(() => n.classList.remove("show"), 2600);
+    };
+    const desktop = matchMedia("(hover: hover) and (pointer: fine)").matches;
+    document.querySelectorAll("#contact-main .tile-phone, #contact-main .tile-email").forEach((el) => el.addEventListener("click", (e) => {
+      if (!desktop) return; // phones: let the dialer / mail app open
+      const isPhone = el.classList.contains("tile-phone");
+      if (isPhone) e.preventDefault();
+      navigator.clipboard?.writeText(isPhone ? c.phone : c.email).catch(() => {});
+      toast(t(isPhone ? c.copied.phone : c.copied.email));
+    }));
     $("#socials").innerHTML = links.map(([k, href, label]) =>
       `<li><a href="${esc(href)}" ${k !== "email" ? 'target="_blank" rel="noopener"' : ""} aria-label="${label}">${ICONS[k]}</a></li>`).join("");
   }
