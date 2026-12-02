@@ -419,6 +419,7 @@
       root.classList.toggle("is-playing", playing);
       toggle.setAttribute("aria-label", playing ? "Pause" : "Play");
       toggle.textContent = playing ? "❚❚" : "▶";
+      window.CafeMusic?.duck(playing); // quieter music while she talks
     };
     const toggleHost = () => { root.classList.add("open"); hostMedia().paused ? playHost() : pauseHost(); };
     bubble.addEventListener("click", toggleHost);
@@ -529,6 +530,22 @@
     requestAnimationFrame(observeReveals);
   }
 
+  /* ---------- café background music toggle ---------- */
+  function bindMusic() {
+    const btn = $("#music-toggle"); if (!btn || !window.CafeMusic) return;
+    const label = (on) => lang === "he" ? (on ? "השתקת מוזיקת הרקע" : "הפעלת מוזיקת רקע") : (on ? "Mute background music" : "Play background music");
+    const set = (on) => { btn.setAttribute("aria-pressed", on); btn.classList.toggle("on", on); btn.setAttribute("aria-label", label(on)); };
+    btn.addEventListener("click", async () => {
+      if (CafeMusic.playing) { CafeMusic.stop(); set(false); localStorage.setItem("music", "off"); }
+      else { await CafeMusic.start(); set(true); localStorage.setItem("music", "on"); }
+    });
+    // if the visitor turned it on before, resume on their first interaction (browsers need a click)
+    if (localStorage.getItem("music") === "on") {
+      const resume = async () => { await CafeMusic.start(); set(true); removeEventListener("pointerdown", resume); };
+      addEventListener("pointerdown", resume, { once: true });
+    }
+  }
+
   renderAll();
-  bindHeader(); bindForm(); bindCursor(); bindHost();
+  bindHeader(); bindMusic(); bindForm(); bindCursor(); bindHost();
 })();
