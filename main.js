@@ -388,8 +388,14 @@
     $("#host-label").textContent = t(H.label);
     $("#host-hint").textContent = t(H.hint);
     $("#host-bubble").setAttribute("aria-label", t(H.hint));
-    $("#host-chapters").innerHTML = H.chapters.map((c, k) =>
+    const chips = H.chapters.map((c, k) =>
       `<button type="button" class="host-chip" data-k="${k}">${esc(t(c.label))}</button>`).join("");
+    $("#host-chapters").innerHTML = chips;
+    // the big copy in the About section
+    $("#ah-chips").innerHTML = chips;
+    $("#ah-hint").textContent = t(H.hint);
+    $("#ah-tag").textContent = t(H.label);
+    $("#ah-stage").setAttribute("aria-label", t(H.hint));
     setChapter(hostIdx, false);
   }
 
@@ -404,6 +410,8 @@
     v.loop = !!ch.audio;
     if (ch.audio) hostAudio.src = ch.audio; else hostAudio.removeAttribute("src");
     $("#host-caption").textContent = t(ch.transcript);
+    $("#ah-caption").textContent = t(ch.transcript);
+    const av = $("#ah-video"); if (av && av.getAttribute("src") !== ch.video) av.src = ch.video;
     $$(".host-chip").forEach((b, i) => b.setAttribute("aria-pressed", i === k));
     if (autoplay) playHost();
   }
@@ -425,6 +433,12 @@
       toggle.setAttribute("aria-label", playing ? "Pause" : "Play");
       toggle.textContent = playing ? "❚❚" : "▶";
       window.CafeMusic?.duck(playing); // quieter music while she talks
+      // mirror the state on the big character in "About"
+      const about = $("#about-host"), av = $("#ah-video");
+      about.classList.toggle("is-playing", playing);
+      about.classList.toggle("has-played", playing || about.classList.contains("has-played"));
+      $("#ah-play").textContent = playing ? "❚❚" : "▶";
+      if (playing) av.play().catch(() => {}); else av.pause();
     };
     const toggleHost = () => { root.classList.add("open"); hostMedia().paused ? playHost() : pauseHost(); };
     bubble.addEventListener("click", toggleHost);
@@ -432,6 +446,12 @@
     // ✕ only minimizes the host to a small tab; tapping the tab brings her back
     $("#host-close").addEventListener("click", (e) => { e.stopPropagation(); pauseHost(); root.classList.remove("open", "peek"); root.classList.add("minimized"); });
     $("#host-reopen").addEventListener("click", () => { root.classList.remove("minimized"); root.classList.add("peek"); });
+    // big character in "About": plays the same voice without opening the floating one
+    $("#ah-stage").addEventListener("click", () => { hostMedia().paused ? playHost() : pauseHost(); });
+    $("#ah-chips").addEventListener("click", (e) => {
+      const b = e.target.closest(".host-chip"); if (!b) return;
+      setChapter(+b.dataset.k, true);
+    });
     $("#host-chapters").addEventListener("click", (e) => {
       const b = e.target.closest(".host-chip"); if (!b) return;
       root.classList.add("open"); setChapter(+b.dataset.k, true);

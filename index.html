@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Rubik:wght@500;700;800;900&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=20261202140850" />
+  <link rel="stylesheet" href="styles.css?v=20261202151051" />
 
   <script type="application/ld+json">
   {
@@ -116,9 +116,19 @@
     <!-- 2. ABOUT -->
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about-grid">
-        <div class="about-photo reveal">
-          <div class="photo-frame" id="about-photo"></div>
-          <div class="photo-badge">B.Sc. CS 💻</div>
+        <!-- the talking character, big: same voice as the floating host (they never talk over each other) -->
+        <div class="about-photo about-host reveal" id="about-host">
+          <p class="ah-bubble">
+            <span class="ah-hint" id="ah-hint"></span>
+            <span class="ah-caption" id="ah-caption" aria-live="polite"></span>
+          </p>
+          <button class="photo-frame ah-stage" id="ah-stage" type="button">
+            <span id="about-photo" class="ah-img"></span>
+            <video id="ah-video" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <span class="ah-play" id="ah-play" aria-hidden="true">▶</span>
+          </button>
+          <span class="ah-tag" id="ah-tag"></span>
+          <div class="ah-chips" id="ah-chips"></div>
         </div>
         <div class="about-copy">
           <p class="section-kicker reveal">01</p>
@@ -276,6 +286,6 @@
 
   <script src="config.js?v=20261202150250"></script>
   <script src="music.js?v=20261202124033" defer></script>
-  <script src="main.js?v=20261202143744" defer></script>
+  <script src="main.js?v=20261202151051" defer></script>
 </body>
 </html>
