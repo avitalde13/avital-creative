@@ -449,6 +449,13 @@
     setTimeout(() => root.classList.remove("peek"), 9000);
     root.addEventListener("mouseenter", () => root.classList.add("peek"));
     root.addEventListener("mouseleave", () => root.classList.remove("peek"));
+    // tuck the greeting away as soon as the visitor starts scrolling, so it never sits on the content
+    let peekTimer;
+    addEventListener("scroll", () => {
+      root.classList.toggle("compact", scrollY > 300 && !root.classList.contains("open"));
+      if (root.classList.contains("open")) return;
+      root.classList.remove("peek"); clearTimeout(peekTimer);
+    }, { passive: true });
   }
 
   /* ---------- interactions ---------- */
