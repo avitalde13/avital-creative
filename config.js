@@ -362,7 +362,7 @@ window.SITE_CONFIG = {
       {
         label: { he: "מי אני?", en: "Who am I?" },
         video: "assets/host/host-me.mp4", // סרטון אחד של הדמות, מתנגן בלולאה מתחת לקול
-        audio: "assets/host/me-eleven-1d.m4a", // שם המשפחה הוסר עם הפסקה טבעית (הוגה לא נכון); לגרסה המלאה: me-eleven-1.m4a
+        audio: "assets/host/me-eleven-1e.m4a", // "אביטל" מחובר ישירות ל"מירושלים" (בלי שם המשפחה); גרסאות קודמות: 1d (עם הפסקה), 1 (המלאה)
         transcript: { he: "היי! אני אביטל, מירושלים – יוצרת תוכן, עורכת וידאו ובונה אתרים עם AI. קריאייטיב עם מוח של מתכנתת!", en: "Hi! I'm Avital from Jerusalem. I create content, edit videos and build websites with AI. In short? A creative with a programmer's brain." },
       },
       {
