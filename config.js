@@ -92,12 +92,12 @@ window.SITE_CONFIG = {
         en: "I'm a creative content creator with a **B.Sc. in Computer Science** and a **graphic design course at Studio B6** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
       },
       {
-        he: "בעברי קצינת חינוך בצה״ל: הובלתי אנשים, למדתי להפוך צורך של לקוח לרעיון ברור ולנהל תהליכים יצירתיים מהבריף ועד המסירה.",
-        en: "As a former IDF Education Officer I led people, learned to turn a client's need into a clear idea, and drove creative processes from brief to delivery.",
+        he: "בעברי קצינת חינוך בצה״ל: הובלתי אנשים, עבדתי מול מחלקות בעיריות של ערי אזור המרכז, למדתי להפוך צורך של לקוח לרעיון ברור ולנהל תהליכים יצירתיים מהבריף ועד המסירה.",
+        en: "As a former IDF Education Officer I led people, worked with municipal departments across cities in central Israel, learned to turn a client's need into a clear idea, and drove creative processes from brief to delivery.",
       },
       {
-        he: "את האהבה שלי לכושר הפכתי לכלי שיווקי: התוכן שאני מצלמת בחדר הכושר הוא אמיתי ומדבר לקהל אמיתי — ומשם הגיעו גם שיתופי הפעולה עם מותגים כמו Hybrid Israel, שבהם הכושר הפך לבמה לפרסום ולבניית מותג.",
-        en: "I turned my love of fitness into a marketing tool: the content I film at the gym is real and speaks to a real audience — which led to brand collaborations like Hybrid Israel, where fitness became a stage for advertising and brand building.",
+        he: "את האהבה שלי לכושר הפכתי לכלי שיווקי: התוכן שאני מצלמת בחדר הכושר מדבר לקהל אמיתי — ומשם הגיעו גם שיתופי הפעולה עם מותגים כמו Hybrid Israel, שבהם הכושר הפך לבמה לפרסום ולבניית מותג.",
+        en: "I turned my love of fitness into a marketing tool: the content I film at the gym speaks to a real audience — which led to brand collaborations like Hybrid Israel, where fitness became a stage for advertising and brand building.",
       },
       {
         he: "התנסיתי בהרבה עולמות — חינוך והדרכה, פיתוח ובדיקות תוכנה, יצירת תוכן — ובכולם החוט המקשר היה זהה: יצירתיות שפוגשת טכנולוגיה, ואיך שתיהן משתלבות בחיים שלנו, שהפכו לטכנולוגיים מתמיד. זה בדיוק המקום שבו אני רוצה להיות, ואני מגיעה אליו עם המון תשוקה ומוטיבציה.",
