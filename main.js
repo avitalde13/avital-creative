@@ -54,6 +54,7 @@
     const ICON_CHAT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>';
     $("#cta-primary").innerHTML = `<span class="cta-label">${esc(t(C.hero.ctaPrimary.label))}</span><span class="cta-icon" aria-hidden="true">${ICON_DOWN}</span>`;
     $("#cta-primary").href = C.hero.ctaPrimary.href;
+    const cvGo = $("#hero-cv .cv-go"); if (cvGo) cvGo.textContent = lang === "he" ? "←" : "→";
     $("#cta-secondary").innerHTML = `<span class="cta-label">${esc(t(C.hero.ctaSecondary.label))}</span><span class="cta-icon" aria-hidden="true">${ICON_CHAT}</span>`;
     $("#cta-secondary").href = C.hero.ctaSecondary.href;
 

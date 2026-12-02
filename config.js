@@ -34,6 +34,7 @@ window.SITE_CONFIG = {
   /* ---------------- HERO ---------------- */
   hero: {
     eyebrow: { he: "היי, אני", en: "Hi, I'm" },
+    cvLabel: { he: "לקורות החיים שלי", en: "My CV" }, // הכפתור בראש העמוד שמוביל ל־cv.html
     tagline: {
       he: "Social Media Creative | עורכת וידאו | בניית אתרים ותוכן בעזרת AI",
       en: "Social Media Creative | Video Editor | AI-powered Websites & Content",

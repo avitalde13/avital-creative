@@ -995,3 +995,30 @@ html[dir="ltr"] .host { inset-inline-end: auto; inset-inline-start: 1rem; flex-d
 @media (max-width: 860px) { .music-toggle { height: 40px; min-width: 44px; } }
 /* music is "on" but waiting for the first touch: gentle pulse on the note */
 .music-toggle.armed:not(.playing) .mt-bars i { animation-duration: 1.8s; opacity: .55; }
+
+/* ===== host bubble: a little bigger so it stands out ===== */
+.host-bubble { width: 132px; height: 132px; }
+.host.compact:not(.open) .host-bubble { width: 100px; height: 100px; }
+.host.compact:not(.open) .host-tag { font-size: .62rem; bottom: -11px; }
+@media (max-width: 600px) {
+  .host-bubble { width: 92px; height: 92px; }
+  .host.compact:not(.open) .host-bubble { width: 76px; height: 76px; }
+}
+
+/* ===== CV link at the very top of the hero ===== */
+.hero-cv {
+  display: inline-flex; align-items: center; gap: .55rem; margin-bottom: 1rem; padding: .45rem .5rem .45rem 1rem;
+  border-radius: 999px; text-decoration: none; font-weight: 700; font-size: .95rem; color: var(--plum);
+  background: rgba(255,255,255,.75); border: 1px solid var(--gold); backdrop-filter: blur(10px);
+  box-shadow: 0 10px 24px -14px rgba(74,59,71,.45); transition: transform .35s var(--ease), box-shadow .35s var(--ease), background .3s;
+}
+.hero-cv:hover { transform: translateY(-2px); background: #fff; box-shadow: 0 14px 28px -14px rgba(74,59,71,.55); }
+.hero-cv .cv-ico {
+  width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: .9rem;
+  background: linear-gradient(135deg, #C98A9C, var(--rose-deep)); color: #fff;
+}
+.hero-cv .cv-go { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--blush); color: var(--rose-deep); transition: transform .35s var(--ease); }
+.hero-cv:hover .cv-go { transform: translateX(-3px); }
+html[dir="ltr"] .hero-cv:hover .cv-go { transform: translateX(3px); }
+.hero-cv .cv-new { font-size: .7rem; font-weight: 800; padding: .1rem .45rem; border-radius: 999px; background: var(--plum); color: var(--cream); }
+@media (max-width: 860px) { .hero-cv { margin-inline: auto; } }
