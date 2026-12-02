@@ -1,40 +1,32 @@
-/* Parisian café background music, composed live in the browser (Web Audio, no audio files).
-   A cheerful, calm 3/4 musette waltz: an accordion-style melody, "pompe" guitar chords,
-   a light bass, and a soft brush. Browsers block sound until the visitor interacts,
-   so it starts on the first click / tap / key press anywhere on the page.
-   It dips automatically while the talking character speaks. */
+/* Calm café piano, composed live in the browser (Web Audio, no audio files).
+   Solo piano only: a soft left hand playing broken jazz-café chords and a simple,
+   lyrical right-hand melody, slow and relaxed, with a little room reverb.
+   Browsers block sound until the visitor interacts, so it starts on the first
+   click / tap / key press anywhere. It dips automatically while the character speaks. */
 window.CafeMusic = (() => {
   let ctx, master, bus, verbSend, timer, playing = false, ducked = false;
-  const VOLUME = 0.15, DUCKED = 0.03;
-  const BPM = 138, BEAT = 60 / BPM, BAR = BEAT * 3; // waltz
+  const VOLUME = 0.22, DUCKED = 0.05;
+  const BPM = 66, BEAT = 60 / BPM, BAR = BEAT * 4;
   const midi = (n) => 440 * Math.pow(2, (n - 69) / 12);
 
-  // 16-bar tune in C major. melody: [note, beats]; chord: root + triad for the guitar "pompe".
+  // 8 bars in C major. lh = left-hand broken-chord notes (eighths), mel = [note, beats] (0 = rest)
   const SONG = [
-    { root: 48, chord: [60, 64, 67], mel: [[64, 1], [67, 1], [72, 1]] },          // C
-    { root: 45, chord: [57, 60, 64], mel: [[71, 2], [69, 1]] },                   // Am
-    { root: 50, chord: [57, 62, 65], mel: [[65, 1], [69, 1], [74, 1]] },          // Dm
-    { root: 43, chord: [55, 59, 65], mel: [[72, 2], [71, 1]] },                   // G7
-    { root: 48, chord: [60, 64, 67], mel: [[76, 1], [74, 1], [72, 1]] },          // C
-    { root: 40, chord: [56, 59, 62], mel: [[71, 1], [68, 1], [71, 1]] },          // E7
-    { root: 45, chord: [57, 60, 64], mel: [[69, 3]] },                            // Am
-    { root: 45, chord: [55, 61, 64], mel: [[67, 1], [69, 1], [73, 1]] },          // A7
-    { root: 50, chord: [57, 62, 65], mel: [[74, 1], [77, 1], [76, 1]] },          // Dm
-    { root: 43, chord: [55, 59, 65], mel: [[74, 2], [71, 1]] },                   // G7
-    { root: 48, chord: [60, 64, 67], mel: [[72, 1], [76, 1], [79, 1]] },          // C
-    { root: 45, chord: [55, 61, 64], mel: [[79, 2], [76, 1]] },                   // A7
-    { root: 50, chord: [57, 62, 65], mel: [[77, 1], [76, 1], [74, 1]] },          // Dm
-    { root: 43, chord: [55, 59, 65], mel: [[71, 1], [72, 1], [74, 1]] },          // G7
-    { root: 48, chord: [60, 64, 67], mel: [[72, 2], [67, 1]] },                   // C
-    { root: 48, chord: [60, 64, 67], mel: [[72, 3]] },                            // C
+    { lh: [48, 55, 64, 59, 64, 55, 64, 59], mel: [[76, 2], [74, 1], [76, 1]] },        // Cmaj7
+    { lh: [45, 52, 60, 55, 60, 52, 60, 55], mel: [[72, 3], [69, 1]] },                 // Am7
+    { lh: [50, 57, 65, 60, 65, 57, 65, 60], mel: [[77, 2], [76, 1], [74, 1]] },        // Dm7
+    { lh: [43, 50, 59, 53, 59, 50, 59, 53], mel: [[71, 3], [67, 1]] },                 // G7
+    { lh: [40, 47, 55, 50, 55, 47, 55, 50], mel: [[79, 2], [77, 1], [76, 1]] },        // Em7
+    { lh: [45, 52, 61, 55, 61, 52, 61, 55], mel: [[73, 2], [76, 2]] },                 // A7
+    { lh: [50, 57, 65, 60, 43, 50, 59, 53], mel: [[74, 2], [77, 1], [71, 1]] },        // Dm7 | G7
+    { lh: [48, 55, 64, 59, 67, 64, 59, 55], mel: [[72, 4]] },                          // Cmaj7
   ];
-  let bar = 0, nextTime = 0, round = 0;
+  let bar = 0, round = 0, nextTime = 0;
 
-  function impulse(seconds = 1.8) {
+  function impulse(seconds = 2.2) {
     const len = ctx.sampleRate * seconds, buf = ctx.createBuffer(2, len, ctx.sampleRate);
     for (let c = 0; c < 2; c++) {
       const d = buf.getChannelData(c);
-      for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3.2);
+      for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3.5);
     }
     return buf;
   }
@@ -42,73 +34,58 @@ window.CafeMusic = (() => {
   function setup() {
     ctx = new (window.AudioContext || window.webkitAudioContext)();
     master = ctx.createGain(); master.gain.value = 0; master.connect(ctx.destination);
-    const tone = ctx.createBiquadFilter(); tone.type = "lowpass"; tone.frequency.value = 5200; tone.Q.value = 0.2;
-    tone.connect(master);
+    const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -20; comp.ratio.value = 3; comp.connect(master);
+    const tone = ctx.createBiquadFilter(); tone.type = "lowpass"; tone.frequency.value = 3800; tone.Q.value = 0.1;
+    tone.connect(comp);
     bus = ctx.createGain(); bus.gain.value = 1; bus.connect(tone);
     const verb = ctx.createConvolver(); verb.buffer = impulse();
-    verbSend = ctx.createGain(); verbSend.gain.value = 0.22; verbSend.connect(verb); verb.connect(tone);
+    verbSend = ctx.createGain(); verbSend.gain.value = 0.28; verbSend.connect(verb); verb.connect(tone);
   }
 
-  // accordion: three reeds slightly detuned (the classic Paris "musette" shimmer) + gentle bellows swell
-  function accordion(freq, t, dur, vel = 0.045) {
-    const g = ctx.createGain();
-    g.gain.setValueAtTime(0, t);
-    g.gain.linearRampToValueAtTime(vel, t + 0.04);
-    g.gain.setValueAtTime(vel, t + Math.max(0.05, dur - 0.08));
-    g.gain.linearRampToValueAtTime(0, t + dur);
-    const f = ctx.createBiquadFilter(); f.type = "lowpass"; f.frequency.value = 2600; f.Q.value = 0.7;
-    f.connect(g);
-    [-9, 0, 9].forEach((cents) => {
-      const o = ctx.createOscillator(); o.type = "sawtooth"; o.frequency.value = freq; o.detune.value = cents;
-      const og = ctx.createGain(); og.gain.value = 0.33;
-      o.connect(og); og.connect(f); o.start(t); o.stop(t + dur + 0.05);
+  // a warm piano voice: harmonic partials that fade faster the higher they are,
+  // slightly stretched tuning (like real strings) and a tiny soft hammer at the start
+  function piano(note, t, dur, vel = 0.05) {
+    const f0 = midi(note);
+    const ring = Math.min(5, dur + 1.6 - (note - 48) * 0.012); // lower notes ring longer
+    const out = ctx.createGain(); out.gain.value = vel;
+    [[1, 1], [2, 0.42], [3, 0.18], [4, 0.09], [5, 0.04], [6, 0.02]].forEach(([n, amp]) => {
+      const o = ctx.createOscillator(); o.type = "sine";
+      o.frequency.value = f0 * n * (1 + 0.00035 * n * n);
+      const g = ctx.createGain();
+      const decay = ring / Math.pow(n, 0.7);
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(amp, t + 0.006);
+      g.gain.exponentialRampToValueAtTime(amp * 0.25, t + Math.min(0.6, decay * 0.3));
+      g.gain.exponentialRampToValueAtTime(0.0001, t + decay);
+      o.connect(g); g.connect(out); o.start(t); o.stop(t + decay + 0.05);
     });
-    g.connect(bus); g.connect(verbSend);
+    // release when the key is lifted (dampers), unless it's a long note
+    out.gain.setValueAtTime(vel, t + dur);
+    out.gain.linearRampToValueAtTime(vel * 0.15, t + dur + 0.35);
+    // hammer
+    const len = 0.012 * ctx.sampleRate, hb = ctx.createBuffer(1, len, ctx.sampleRate), hd = hb.getChannelData(0);
+    for (let i = 0; i < len; i++) hd[i] = (Math.random() * 2 - 1) * (1 - i / len);
+    const h = ctx.createBufferSource(); h.buffer = hb;
+    const hf = ctx.createBiquadFilter(); hf.type = "bandpass"; hf.frequency.value = Math.min(4000, f0 * 4); hf.Q.value = 1;
+    const hg = ctx.createGain(); hg.gain.value = vel * 0.25;
+    h.connect(hf); hf.connect(hg); hg.connect(bus); h.start(t);
+    out.connect(bus); out.connect(verbSend);
   }
 
-  // guitar "pompe": short, bright chord stab
-  function pompe(notes, t, vel = 0.03) {
-    notes.forEach((n, i) => {
-      const o = ctx.createOscillator(); o.type = "triangle"; o.frequency.value = midi(n);
-      const g = ctx.createGain(); const tt = t + i * 0.008;
-      g.gain.setValueAtTime(0, tt); g.gain.linearRampToValueAtTime(vel, tt + 0.006);
-      g.gain.exponentialRampToValueAtTime(0.0001, tt + 0.22);
-      o.connect(g); g.connect(bus); g.connect(verbSend); o.start(tt); o.stop(tt + 0.3);
-    });
-  }
-
-  function bass(freq, t, dur) {
-    const o = ctx.createOscillator(); o.type = "sine"; o.frequency.value = freq;
-    const o2 = ctx.createOscillator(); o2.type = "triangle"; o2.frequency.value = freq;
-    const g = ctx.createGain();
-    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.14, t + 0.02);
-    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-    const g2 = ctx.createGain(); g2.gain.value = 0.35;
-    o.connect(g); o2.connect(g2); g2.connect(g); g.connect(bus);
-    o.start(t); o2.start(t); o.stop(t + dur + 0.05); o2.stop(t + dur + 0.05);
-  }
-
-  function brush(t, vel = 0.018) {
-    const len = 0.09 * ctx.sampleRate, buf = ctx.createBuffer(1, len, ctx.sampleRate), d = buf.getChannelData(0);
-    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2);
-    const s = ctx.createBufferSource(); s.buffer = buf;
-    const f = ctx.createBiquadFilter(); f.type = "highpass"; f.frequency.value = 6000;
-    const g = ctx.createGain(); g.gain.value = vel;
-    s.connect(f); f.connect(g); g.connect(bus); s.start(t);
-  }
+  // small human touches: slightly uneven timing and loudness
+  const human = () => (Math.random() - 0.5) * 0.018;
+  const soft = (v) => v * (0.85 + Math.random() * 0.3);
 
   function scheduleBar(t) {
     const b = SONG[bar % SONG.length];
-    // waltz: bass on 1 (alternating root / fifth), guitar on 2 and 3
-    const altFifth = (bar % 2 === 1);
-    bass(midi(b.root + (altFifth ? 7 : 0)), t, BEAT * 0.95);
-    pompe(b.chord, t + BEAT); pompe(b.chord, t + BEAT * 2, 0.024);
-    brush(t + BEAT); brush(t + BEAT * 2, 0.012);
-    // melody, an octave higher on every second time round for variety
-    const lift = (round % 2 === 1) ? 12 : 0;
+    const eighth = BEAT / 2;
+    // left hand: gentle broken chords, the first note of each half a touch stronger
+    b.lh.forEach((n, i) => piano(n, t + i * eighth + human(), eighth * 2.2, soft(i % 4 === 0 ? 0.04 : 0.026)));
+    // right hand: the melody; on alternate rounds it breathes more (some notes left out) and sits higher
     let beat = 0;
-    b.mel.forEach(([n, len]) => {
-      accordion(midi(n + lift), t + beat * BEAT, len * BEAT * 0.96, lift ? 0.032 : 0.045);
+    b.mel.forEach(([n, len], i) => {
+      const skip = round % 2 === 1 && i === b.mel.length - 1 && b.mel.length > 2;
+      if (n && !skip) piano(n + (round % 4 === 2 ? 12 : 0), t + beat * BEAT + human(), len * BEAT * 0.95, soft(0.05));
       beat += len;
     });
     bar++;
@@ -116,7 +93,7 @@ window.CafeMusic = (() => {
   }
 
   function scheduler() {
-    while (nextTime < ctx.currentTime + 0.6) { scheduleBar(nextTime); nextTime += BAR; }
+    while (nextTime < ctx.currentTime + 0.8) { scheduleBar(nextTime); nextTime += BAR; }
   }
 
   function fadeTo(v, s = 1.2) {
@@ -132,18 +109,18 @@ window.CafeMusic = (() => {
       if (!ctx) setup();
       if (ctx.state === "suspended") await ctx.resume();
       if (playing) return;
-      playing = true; bar = 0; round = 0; nextTime = ctx.currentTime + 0.1;
-      scheduler(); timer = setInterval(scheduler, 200);
-      fadeTo(ducked ? DUCKED : VOLUME, 2.5);
+      playing = true; bar = 0; round = 0; nextTime = ctx.currentTime + 0.15;
+      scheduler(); timer = setInterval(scheduler, 250);
+      fadeTo(ducked ? DUCKED : VOLUME, 3);
     },
     stop() {
       if (!ctx || !playing) return;
-      playing = false; fadeTo(0, 0.8);
-      setTimeout(() => { if (!playing) clearInterval(timer); }, 900);
+      playing = false; fadeTo(0, 1);
+      setTimeout(() => { if (!playing) clearInterval(timer); }, 1100);
     },
     duck(on) {
       ducked = on;
-      if (ctx && playing) fadeTo(on ? DUCKED : VOLUME, on ? 0.4 : 1.5);
+      if (ctx && playing) fadeTo(on ? DUCKED : VOLUME, on ? 0.5 : 1.8);
     },
   };
 })();
