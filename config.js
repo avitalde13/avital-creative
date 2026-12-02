@@ -88,8 +88,8 @@ window.SITE_CONFIG = {
     photo: "assets/host/me-smile.jpg", // הדמות התלת־ממדית שלך (אפשר להחליף לתמונה אמיתית, יחס 4:5)
     paragraphs: [
       {
-        he: "אני יוצרת תוכן קריאייטיבית עם **תואר B.Sc. במדעי המחשב** — מה שאומר שאני לא רק יודעת מה נראה טוב, אלא גם מבינה מה קורה מאחורי הקלעים: אלגוריתמים, פלטפורמות וקוד.",
-        en: "I'm a creative content creator with a **B.Sc. in Computer Science** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
+        he: "אני יוצרת תוכן קריאייטיבית עם **תואר B.Sc. במדעי המחשב** ועם **קורס עיצוב גרפי בסטודיו B6** — מה שאומר שאני לא רק יודעת מה נראה טוב, אלא גם מבינה מה קורה מאחורי הקלעים: אלגוריתמים, פלטפורמות וקוד.",
+        en: "I'm a creative content creator with a **B.Sc. in Computer Science** and a **graphic design course at Studio B6** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
       },
       {
         he: "בעברי קצינת חינוך בצה״ל: הובלתי אנשים, למדתי להפוך צורך של לקוח לרעיון ברור ולנהל תהליכים יצירתיים מהבריף ועד המסירה.",
@@ -154,10 +154,10 @@ window.SITE_CONFIG = {
         tint: "sage",
         title: { he: "בניית אתרים עם AI", en: "AI-built Websites" },
         text: {
-          he: "עם תואר במדעי המחשב אני בונה אתרים לעומק — מבינה את הקוד ואת מה שקורה מאחורי הקלעים, ויודעת לתחזק ולשדרג אותם לאורך זמן. במקביל אני מנחה ומפעילה את כלי ה־AI המתקדמים, כמו Claude ו־Higgsfield, כדי להגיע מהבריף לאתר חי, מעוצב ומהיר — בזמן שיא.",
-          en: "With a B.Sc. in Computer Science I build websites in depth — I understand the code and what happens under the hood, and I can maintain and upgrade them over time. I also direct today's leading AI tools, like Claude and Higgsfield, to go from brief to a fast, beautiful live site in record time.",
+          he: "עם תואר במדעי המחשב ורקע בעיצוב גרפי (סטודיו B6) אני בונה אתרים לעומק — מבינה את הקוד ואת מה שקורה מאחורי הקלעים, ויודעת לתחזק ולשדרג אותם לאורך זמן. במקביל אני מנחה ומפעילה את כלי ה־AI המתקדמים, כמו Claude ו־Higgsfield, כדי להגיע מהבריף לאתר חי, מעוצב ומהיר — בזמן שיא.",
+          en: "With a B.Sc. in Computer Science and a graphic design background (Studio B6) I build websites in depth — I understand the code and what happens under the hood, and I can maintain and upgrade them over time. I also direct today's leading AI tools, like Claude and Higgsfield, to go from brief to a fast, beautiful live site in record time.",
         },
-        tags: { he: ["B.Sc. מדעי המחשב", "בנייה ותחזוקה לעומק", "Claude", "Higgsfield", "דפי נחיתה"], en: ["B.Sc. Computer Science", "In-depth build & maintenance", "Claude", "Higgsfield", "Landing pages"] },
+        tags: { he: ["B.Sc. מדעי המחשב", "עיצוב גרפי · Studio B6", "בנייה ותחזוקה לעומק", "Claude", "Higgsfield", "דפי נחיתה"], en: ["B.Sc. Computer Science", "Graphic design · Studio B6", "In-depth build & maintenance", "Claude", "Higgsfield", "Landing pages"] },
         examples: [
           { text: { he: "האתר הזה", en: "This site" }, url: "#top" },
           { text: { he: "פורטפוליו הייטק", en: "Tech portfolio" }, url: "https://avital-debachar.vercel.app/" },
