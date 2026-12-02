@@ -294,6 +294,9 @@
     .bullets li { font-size: 7.95pt; line-height: 1.42; }
     .proj p { line-height: 1.35; }
     @media screen and (max-width: 820px) { .summary, .bullets li { font-size: 13px; } }
+    /* title line: own full-width row, always one line */
+    .role-full { display: inline-block; margin-top: 2.6mm; white-space: nowrap; font-size: 8.6pt; }
+    @media screen and (max-width: 820px) { .role-full { white-space: normal; font-size: 13px; } }
   </style>
 </head>
 <body>
@@ -378,8 +381,6 @@
         <div>
           <p class="hello">היי, אני</p>
           <h1 class="name">אביטל דה‑בכר</h1>
-          <p class="role">Social Media Creative | עורכת וידאו | בניית אתרים ותוכן בעזרת AI</p>
-          <p class="badges"><span class="degree-badge">🎓 <b>B.Sc. במדעי המחשב</b> · המכללה למנהל · 2024</span><span class="degree-badge design-badge">🎨 <b>עיצוב גרפי</b> · סטודיו B6</span></p>
         </div>
         <!-- הכתובת של האתר החדש -->
         <a class="site-cta" href="https://avital-creative.vercel.app/" target="_blank" rel="noopener">
@@ -388,6 +389,9 @@
           <span class="cta-url">avital-creative.vercel.app</span>
         </a>
       </header>
+      <!-- full width so the title line never wraps -->
+      <p class="role role-full">Social Media Creative | עורכת וידאו | בניית אתרים ותוכן בעזרת AI</p>
+      <p class="badges"><span class="degree-badge">🎓 <b>B.Sc. במדעי המחשב</b> · המכללה למנהל · 2024</span><span class="degree-badge design-badge">🎨 <b>עיצוב גרפי</b> · סטודיו B6</span></p>
 
       <p class="summary">
         יוצרת תוכן ועורכת וידאו עם <strong class="degree">🎓 תואר B.Sc. במדעי המחשב</strong> ו<strong class="degree">🎨 קורס עיצוב גרפי בסטודיו B6</strong>, שמחברת בין חשיבה קריאייטיבית להבנה עמוקה של מה שקורה מאחורי הקלעים – אלגוריתמים, פלטפורמות, קוד ואתרים.
