@@ -345,7 +345,8 @@
   }
 
   function bindForm() {
-    const form = $("#contact-form"), status = $(".form-status", form), btn = $("button[type=submit]", form);
+    const form = $("#contact-form"); if (!form) return; // the form was removed from the page
+    const status = $(".form-status", form), btn = $("button[type=submit]", form);
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       let ok = true;
