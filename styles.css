@@ -993,3 +993,5 @@ html[dir="ltr"] .host { inset-inline-end: auto; inset-inline-start: 1rem; flex-d
   content: ""; position: absolute; width: 18px; height: 1.5px; background: var(--plum-soft); transform: rotate(-35deg); border-radius: 2px; opacity: .7;
 }
 @media (max-width: 860px) { .music-toggle { height: 40px; min-width: 44px; } }
+/* music is "on" but waiting for the first touch: gentle pulse on the note */
+.music-toggle.armed:not(.playing) .mt-bars i { animation-duration: 1.8s; opacity: .55; }

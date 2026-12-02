@@ -534,15 +534,24 @@
   function bindMusic() {
     const btn = $("#music-toggle"); if (!btn || !window.CafeMusic) return;
     const label = (on) => lang === "he" ? (on ? "השתקת מוזיקת הרקע" : "הפעלת מוזיקת רקע") : (on ? "Mute background music" : "Play background music");
-    const set = (on) => { btn.setAttribute("aria-pressed", on); btn.classList.toggle("on", on); btn.setAttribute("aria-label", label(on)); };
+    const set = (on) => { btn.setAttribute("aria-pressed", on); btn.classList.toggle("on", on); btn.classList.toggle("playing", on && CafeMusic.playing); if (CafeMusic.playing) btn.classList.remove("armed"); btn.setAttribute("aria-label", label(on)); };
     btn.addEventListener("click", async () => {
+      disarm();
       if (CafeMusic.playing) { CafeMusic.stop(); set(false); localStorage.setItem("music", "off"); }
       else { await CafeMusic.start(); set(true); localStorage.setItem("music", "on"); }
     });
-    // if the visitor turned it on before, resume on their first interaction (browsers need a click)
-    if (localStorage.getItem("music") === "on") {
-      const resume = async () => { await CafeMusic.start(); set(true); removeEventListener("pointerdown", resume); };
-      addEventListener("pointerdown", resume, { once: true });
+    // Music is on by default. Browsers only allow sound after the visitor interacts,
+    // so it starts on the first click / tap / key press anywhere (unless they turned it off before).
+    const EVENTS = ["pointerdown", "touchstart", "keydown"];
+    const firstTouch = async (e) => {
+      if (e.target.closest && e.target.closest("#music-toggle")) return; // the button handles itself
+      disarm();
+      try { await CafeMusic.start(); set(true); } catch (_) {}
+    };
+    function disarm() { EVENTS.forEach((ev) => removeEventListener(ev, firstTouch, true)); }
+    if (localStorage.getItem("music") !== "off") {
+      set(true); btn.classList.add("armed"); // shows it's on its way
+      EVENTS.forEach((ev) => addEventListener(ev, firstTouch, { capture: true, passive: true }));
     }
   }
 
