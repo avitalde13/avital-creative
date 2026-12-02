@@ -8,6 +8,7 @@
 
   const t = (v) => (v == null ? "" : typeof v === "object" && !Array.isArray(v) ? v[lang] ?? v.he ?? "" : v);
   const get = (path) => path.split(".").reduce((o, k) => o?.[k], C);
+  const rich = (txt) => esc(txt).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); // **מודגש**
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const el = (html) => { const d = document.createElement("template"); d.innerHTML = html.trim(); return d.content.firstElementChild; };
 
@@ -23,7 +24,11 @@
 
   /* ---------- simple bindings ---------- */
   function bindTexts() {
-    $$("[data-bind]").forEach((n) => (n.textContent = t(get(n.dataset.bind))));
+    $$("[data-bind]").forEach((n) => {
+      const v = t(get(n.dataset.bind));
+      if (typeof v === "string" && v.includes("**")) n.innerHTML = rich(v); // **מודגש**
+      else n.textContent = v;
+    });
     $$("[data-i18n]").forEach((n) => (n.textContent = t(get(n.dataset.i18n))));
   }
 
@@ -94,7 +99,6 @@
   function renderAbout() {
     const p = $("#about-photo");
     p.innerHTML = C.about.photo ? `<img src="${esc(C.about.photo)}" alt="${esc(t(C.brand.name))}" loading="lazy">` : "A";
-    const rich = (txt) => esc(txt).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); // **מודגש**
     const paras = C.about.paragraphs.map((x, k) => `<p class="reveal" style="--d:${k * 0.1}s">${rich(t(x))}</p>`);
     const photos = (C.about.photos || []).length ? `<div class="degree-photos reveal">${C.about.photos.map((ph, k) =>
       `<figure class="polaroid" style="--r:${[-4, 2.5, -1.5][k % 3]}deg"><img src="${esc(ph.src)}" alt="${esc(t(ph.alt))}" loading="lazy" decoding="async"><figcaption>${esc(t(ph.caption))}</figcaption></figure>`).join("")}</div>` : "";
@@ -110,7 +114,7 @@
       <article class="service-card glass reveal" data-tint="${s.tint}" style="--d:${k * 0.12}s">
         <div class="service-icon" aria-hidden="true">${s.icon}</div>
         <h3>${esc(t(s.title))}</h3>
-        <p>${esc(t(s.text))}</p>
+        <p>${rich(t(s.text))}</p>
         <div class="tags">${(t(s.tags) || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div>
         ${s.examples?.length ? `<div class="examples"><p class="ex-title">${lang === "he" ? "דוגמאות מהעבודה שלי" : "Examples of my work"}</p><ul>${s.examples.map((e) => {
           const ext = /^https?:/.test(e.url);
