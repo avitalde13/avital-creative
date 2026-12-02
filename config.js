@@ -101,7 +101,7 @@ window.SITE_CONFIG = {
         en: "I turned my love of fitness into a marketing tool: the content I film at the gym speaks to a real audience — which led to brand collaborations like Hybrid Israel, where fitness became a stage for advertising and brand building.",
       },
       {
-        he: "**התנסיתי בהרבה עולמות** — חינוך והדרכה, פיתוח ובדיקות תוכנה, יצירת תוכן ועיצוב גרפי — ובכולם החוט המקשר היה זהה: יצירתיות שפוגשת טכנולוגיה, ואיך שתיהן משתלבות בחיים שלנו, שהפכו לטכנולוגיים מתמיד. זה בדיוק המקום שבו אני רוצה להיות, ואני מגיעה אליו עם המון תשוקה ומוטיבציה.",
+        he: "**התנסיתי בהרבה עולמות** — חינוך והדרכה, פיתוח ובדיקות תוכנה, יצירת תוכן ועיצוב גרפי — ובכולם החוט המקשר היה זהה: יצירתיות שפוגשת טכנולוגיה, ואיך שתיהן משתלבות בחיים שלנו, שהפכו לטכנולוגיים מתמיד. זה בדיוק המקום שבו אני רוצה להיות, ואני מגיעה אליו עם **המון תשוקה ומוטיבציה**.",
         en: "I've worked across many worlds — education and training, software development and QA, content creation and graphic design — and the common thread was always the same: creativity meeting technology, and how both shape our increasingly tech-driven lives. That's exactly where I want to be, and I bring a lot of passion and drive to it.",
       },
     ],
