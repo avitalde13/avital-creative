@@ -542,7 +542,7 @@
     });
     // Music is on by default. Browsers only allow sound after the visitor interacts,
     // so it starts on the first click / tap / key press anywhere (unless they turned it off before).
-    const EVENTS = ["pointerdown", "touchstart", "keydown"];
+    const EVENTS = ["pointerdown", "touchstart", "touchend", "click", "keydown"];
     const firstTouch = async (e) => {
       if (e.target.closest && e.target.closest("#music-toggle")) return; // the button handles itself
       disarm();
@@ -550,7 +550,9 @@
     };
     function disarm() { EVENTS.forEach((ev) => removeEventListener(ev, firstTouch, true)); }
     if (localStorage.getItem("music") !== "off") {
-      set(true); btn.classList.add("armed"); // shows it's on its way
+      // some browsers allow sound right away (e.g. sites the visitor already played sound on)
+      if (CafeMusic.tryAutoStart()) { set(true); return; }
+      set(true); btn.classList.add("armed"); // otherwise it starts on the very first touch
       EVENTS.forEach((ev) => addEventListener(ev, firstTouch, { capture: true, passive: true }));
     }
   }

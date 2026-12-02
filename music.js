@@ -105,6 +105,14 @@ window.CafeMusic = (() => {
 
   return {
     get playing() { return playing; },
+    // try to play right away on page load; returns true if the browser allowed it
+    tryAutoStart() {
+      try {
+        if (!ctx) setup();
+        if (ctx.state === "running") { this.start(); return true; }
+      } catch (_) {}
+      return false;
+    },
     async start() {
       if (!ctx) setup();
       if (ctx.state === "suspended") await ctx.resume();
