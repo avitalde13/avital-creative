@@ -93,15 +93,15 @@ window.SITE_CONFIG = {
         en: "I'm a creative content creator with a **B.Sc. in Computer Science** and a **graphic design course at Studio B6** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
       },
       {
-        he: "בעברי **קצינת חינוך בצה״ל**: **פיתחנו אסטרטגיה לקידום ההכנה לצה״ל בבתי הספר, וקידמתי אותה בפגישות עם ראשי ערים ומחלקות בעיריות** בערי אזור המרכז. שם למדתי להוביל אנשים, להציג רעיון מול מקבלי החלטות, להפוך צורך לתוכנית ברורה ולנהל תהליך מהרעיון ועד הביצוע.",
-        en: "As a former **IDF Education Officer** I helped build a **strategy to promote pre-army preparation in schools** and advanced it in meetings with **mayors and municipal departments** across central Israel. There I learned to lead people, pitch ideas to decision-makers, turn a need into a clear plan and drive a process from idea to execution.",
+        he: "בעברי **קצינת חינוך בצה״ל**: **פיתחתי אסטרטגיות לקידום ההכנה לצה״ל בבתי הספר, וקידמתי אותן בפגישות עם ראשי ערים ומחלקות בעיריות** בערי אזור המרכז. שם למדתי להוביל אנשים, להציג רעיון מול מקבלי החלטות, להפוך צורך לתוכנית ברורה ולנהל תהליך מהרעיון ועד הביצוע.",
+        en: "As a former **IDF Education Officer** I developed **strategies to promote pre-army preparation in schools** and advanced them in meetings with **mayors and municipal departments** across central Israel. There I learned to lead people, pitch ideas to decision-makers, turn a need into a clear plan and drive a process from idea to execution.",
       },
       {
         he: "את האהבה שלי לכושר הפכתי לכלי שיווקי: התוכן שאני מצלמת בחדר הכושר מדבר לקהל אמיתי — ומשם הגיעו גם **שיתופי הפעולה עם מותגים** כמו **Hybrid Israel**, שבהם הכושר הפך לבמה לפרסום ולבניית מותג.",
         en: "I turned my love of fitness into a marketing tool: the content I film at the gym speaks to a real audience — which led to brand collaborations like Hybrid Israel, where fitness became a stage for advertising and brand building.",
       },
       {
-        he: "**התנסיתי בהרבה עולמות** — חינוך והדרכה, פיתוח ובדיקות תוכנה, יצירת תוכן ועיצוב גרפי — ובכולם החוט המקשר היה זהה: יצירתיות שפוגשת טכנולוגיה, ואיך שתיהן משתלבות בחיים שלנו, שהפכו לטכנולוגיים מתמיד. זה בדיוק המקום שבו אני רוצה להיות, ואני מגיעה אליו עם **המון תשוקה ומוטיבציה**.",
+        he: "**התנסיתי בהרבה עולמות** — חינוך והדרכה, פיתוח ובדיקות תוכנה, יצירת תוכן ועיצוב גרפי — ובכולם החוט המקשר היה זהה: **יצירתיות שפוגשת טכנולוגיה**, ואיך שתיהן משתלבות בחיים שלנו, שהפכו לטכנולוגיים מתמיד. זה בדיוק המקום שבו אני רוצה להיות, ואני מגיעה אליו עם **המון תשוקה ומוטיבציה**.",
         en: "I've worked across many worlds — education and training, software development and QA, content creation and graphic design — and the common thread was always the same: creativity meeting technology, and how both shape our increasingly tech-driven lives. That's exactly where I want to be, and I bring a lot of passion and drive to it.",
       },
     ],
