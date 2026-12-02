@@ -206,7 +206,7 @@ window.SITE_CONFIG = {
       stack: ["HTML", "CSS", "Vercel"], links: [{ label: { he: "לאתר", en: "Live" }, url: "https://avital-debachar.vercel.app/" }, { label: "GitHub", url: "https://github.com/avitalde13/portfolio" }] },
     { title: { he: "Greenlight – אישורים ורכש לארגונים", en: "Greenlight – approvals & purchasing" }, year: "2026", screenshot: "assets/projects/greenlight.jpg", art: true,
       desc: { he: "בקשות רכש, הוצאות וחופשות בשרשרת אישורים של עד 5 שלבים, מנוע סיכונים מבוסס Claude, תקציבים והתראות.", en: "Purchase, expense and time-off requests through up to 5 approval steps, a Claude risk engine, budgets and alerts." },
-      stack: ["Node.js", "Express", "PostgreSQL", "Claude API"], links: [{ label: "GitHub", url: "https://github.com/avitalde13/greenlight" }] },
+      stack: ["Node.js", "Express", "PostgreSQL", "Claude API", "Neon", "Render"], links: [{ label: { he: "לאתר", en: "Live" }, url: "https://greenlight-np6z.onrender.com/" }, { label: "GitHub", url: "https://github.com/avitalde13/greenlight" }] },
     { title: { he: "Nook Café – אתר ומערכת משובים", en: "Nook Café – site & feedback" }, year: "2026", screenshot: "assets/projects/nook.jpg", art: true,
       desc: { he: "שעות פתיחה חיות, תפריט עם תגיות תזונה, משוב בקוד QR עם תמונות ודשבורד מאובטח לבעלים.", en: "Live opening hours, a tagged menu, QR feedback with photos and a secure owner dashboard." },
       stack: ["Node.js", "Express", "PostgreSQL", "Neon", "Render"], links: [{ label: { he: "לאתר", en: "Live" }, url: "https://nook-cafe.onrender.com/" }, { label: "GitHub", url: "https://github.com/avitalde13/nook-cafe" }] },
