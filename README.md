@@ -43,3 +43,8 @@
 python3 -m http.server 5173
 ```
 ואז לפתוח http://localhost:5173
+
+## קובץ ה־PDF של קורות החיים
+- הכפתור "הורדה כ־PDF" מוריד את `assets/cv/Avital-De-Bachar-CV.pdf`.
+- אחרי שינוי ב־`cv.html` צריך לייצר אותו מחדש (Chrome מותקן במחשב):
+  `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf=assets/cv/Avital-De-Bachar-CV.pdf http://localhost:5173/cv.html`

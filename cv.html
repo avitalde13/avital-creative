@@ -256,6 +256,14 @@
       .sheet::before { border-radius: 10px; }
       .todo { background: none; padding: 0; }
       .site-cta::after { display: none; }
+      /* PDF-safe rendering: solid name colour, no blurred shadows/filters, nothing spilling between columns */
+      .name { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: var(--plum); }
+      .name .grad2 { color: var(--rose-deep); }
+      *, *::before, *::after { box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; text-shadow: none !important; }
+      .side { overflow: hidden; }
+      .site-cta { transform: none; border: .5mm solid var(--gold); }
+      .proj { border: .3mm solid rgba(216,167,177,.7); }
+      .tool span, .ic { border: .3mm solid rgba(216,167,177,.6); }
       a { text-decoration: none; }
     }
     @media screen and (max-width: 820px) {
@@ -291,7 +299,7 @@
 <body>
   <div class="toolbar">
     <a class="tb-btn tb-ghost" href="index.html">→ חזרה לאתר</a>
-    <button class="tb-btn tb-primary" type="button" onclick="window.print()">⬇ הורדה כ־PDF</button>
+    <a class="tb-btn tb-primary" href="assets/cv/Avital-De-Bachar-CV.pdf" download="Avital-De-Bachar-CV.pdf">⬇ הורדה כ־PDF</a>
   </div>
 
   <article class="sheet" aria-label="קורות חיים – אביטל דה-בכר">
