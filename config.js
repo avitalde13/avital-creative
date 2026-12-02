@@ -93,8 +93,8 @@ window.SITE_CONFIG = {
         en: "I'm a creative content creator with a **B.Sc. in Computer Science** and a **graphic design course at Studio B6** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code.",
       },
       {
-        he: "בעברי קצינת חינוך בצה״ל: הובלתי אנשים, עבדתי מול מחלקות בעיריות של ערי אזור המרכז, למדתי להפוך צורך של לקוח לרעיון ברור ולנהל תהליכים יצירתיים מהבריף ועד המסירה.",
-        en: "As a former IDF Education Officer I led people, worked with municipal departments across cities in central Israel, learned to turn a client's need into a clear idea, and drove creative processes from brief to delivery.",
+        he: "בעברי **קצינת חינוך בצה״ל**: פיתחנו **אסטרטגיה לקידום ההכנה לצה״ל בבתי הספר**, וקידמתי אותה בפגישות עם **ראשי ערים ומחלקות בעיריות** בערי אזור המרכז. שם למדתי להוביל אנשים, להציג רעיון מול מקבלי החלטות, להפוך צורך לתוכנית ברורה ולנהל תהליך מהרעיון ועד הביצוע.",
+        en: "As a former **IDF Education Officer** I helped build a **strategy to promote pre-army preparation in schools** and advanced it in meetings with **mayors and municipal departments** across central Israel. There I learned to lead people, pitch ideas to decision-makers, turn a need into a clear plan and drive a process from idea to execution.",
       },
       {
         he: "את האהבה שלי לכושר הפכתי לכלי שיווקי: התוכן שאני מצלמת בחדר הכושר מדבר לקהל אמיתי — ומשם הגיעו גם שיתופי הפעולה עם מותגים כמו Hybrid Israel, שבהם הכושר הפך לבמה לפרסום ולבניית מותג.",
