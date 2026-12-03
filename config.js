@@ -290,8 +290,11 @@ window.SITE_CONFIG = {
     items: [
       { name: "CapCut", logo: "assets/tools/capcut.png", use: { he: "עריכת רילס", en: "Reels editing" } },
       { name: "Premiere Pro", logo: "assets/tools/premiere.svg", use: { he: "עריכה מקצועית", en: "Pro editing" } },
+      { name: "After Effects", logo: "assets/tools/aftereffects.svg", use: { he: "מושן ואנימציה", en: "Motion & animation" } },
+      { name: "Lightroom", logo: "assets/tools/lightroom.svg", use: { he: "עריכת תמונות", en: "Photo editing" } },
       { name: "Canva", logo: "assets/tools/canva.svg", use: { he: "עיצוב גרפי", en: "Design" } },
       { name: "ChatGPT", logo: "assets/tools/chatgpt.svg", use: { he: "רעיונות ותסריטים", en: "Ideas & scripts" } },
+      { name: "Gemini", logo: "assets/tools/gemini.svg", use: { he: "רעיונות, מחקר ותמונות AI", en: "Ideas, research & AI images" } },
       { name: "Claude", logo: "assets/tools/claude.svg", use: { he: "קוד ותוכן", en: "Code & copy" } },
       { name: "Higgsfield", logo: "assets/tools/higgsfield.png", use: { he: "וידאו AI", en: "AI video" } },
       { name: "Midjourney", logo: "assets/tools/midjourney.svg", use: { he: "תמונות AI", en: "AI images" } },
