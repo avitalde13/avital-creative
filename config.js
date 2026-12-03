@@ -297,6 +297,7 @@ window.SITE_CONFIG = {
       { name: "Gemini", logo: "assets/tools/gemini.svg", use: { he: "רעיונות, מחקר ותמונות AI", en: "Ideas, research & AI images" } },
       { name: "Claude", logo: "assets/tools/claude.svg", use: { he: "קוד ותוכן", en: "Code & copy" } },
       { name: "Higgsfield", logo: "assets/tools/higgsfield.png", use: { he: "וידאו AI", en: "AI video" } },
+      { name: "ElevenLabs", logo: "assets/tools/elevenlabs.svg", use: { he: "קולות AI", en: "AI voices" } },
       { name: "Midjourney", logo: "assets/tools/midjourney.svg", use: { he: "תמונות AI", en: "AI images" } },
       { name: "Wix", logo: "assets/tools/wix.svg", use: { he: "אתרים", en: "Websites" } },
       { name: "Webflow", logo: "assets/tools/webflow.svg", use: { he: "אתרים", en: "Websites" } },
