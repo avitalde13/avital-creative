@@ -369,7 +369,7 @@ window.SITE_CONFIG = {
         label: { he: "הדרך שלי", en: "My story" },
         video: "assets/host/host-me.mp4",
         audio: "assets/host/voice-2.m4a", // הקלטה חדשה (ElevenLabs, הקול Dalit)
-        transcript: { he: "יש לי תואר במדעי המחשב, עשיתי קורס בעיצוב גרפי, עבדתי במובילאיי, והייתי קצינת חינוך – אז אני יודעת להוביל ולהפוך רעיון למציאות.", en: "I hold a B.Sc. in Computer Science, took a graphic design course, worked in software QA at Mobileye, and before that I was an IDF Education Officer — so I know how to lead people and turn ideas into real things." },
+        transcript: { he: "יש לי תואר במדעי המחשב, עשיתי קורס בעיצוב גרפי, עבדתי במובילאיי, והייתי קצינת חינוך – אז אני יודעת להוביל אנשים, לפתח אסטרטגיית עבודה ולהפוך רעיון למציאות.", en: "I hold a B.Sc. in Computer Science, took a graphic design course, worked in software QA at Mobileye, and before that I was an IDF Education Officer — so I know how to lead people, build a work strategy and turn ideas into reality." },
       },
       {
         label: { he: "מה אני עושה", en: "What I do" },
