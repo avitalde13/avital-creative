@@ -374,8 +374,8 @@ window.SITE_CONFIG = {
       {
         label: { he: "מה אני עושה", en: "What I do" },
         video: "assets/host/host-me.mp4",
-        audio: "assets/host/me-eleven-3.m4a",
-        transcript: { he: "היום אני מחברת יצירתיות וטכנולוגיה: רילס, קמפיינים ואתרים שעובדים. רוצים לעבוד איתי? גללו למטה ותגידו היי!", en: "Today I bridge creativity and tech: scroll-stopping reels, brand campaigns like Hybrid, and websites that work. Want to work with me? Scroll down and say hi!" },
+        audio: "assets/host/voice-3.m4a", // הקלטה חדשה (ElevenLabs, הקול Dalit)
+        transcript: { he: "היום אני מחברת יצירתיות וטכנולוגיה: רילס, קמפיינים ובניית אתרים. רוצים לעבוד איתי? תגללו למטה ותגידו היי!", en: "Today I bridge creativity and tech: reels, campaigns and building websites. Want to work with me? Scroll down and say hi!" },
       },
     ],
   },
