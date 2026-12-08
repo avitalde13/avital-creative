@@ -89,8 +89,8 @@ window.SITE_CONFIG = {
     photo: "assets/host/me-smile.jpg", // הדמות התלת־ממדית שלך (אפשר להחליף לתמונה אמיתית, יחס 4:5)
     paragraphs: [
       {
-        he: "אני יוצרת תוכן וקריאייטיב עם **תואר B.Sc. במדעי המחשב** ועם **קורס עיצוב גרפי בסטודיו B6** — מה שאומר שאני לא רק יודעת מה נראה טוב, אלא גם מבינה מה קורה מאחורי הקלעים: אלגוריתמים, פלטפורמות וקוד. לכל זה אני משלבת **כלי AI (Claude, ChatGPT, Higgsfield)** — כדי להפוך רעיון לתוצר מוגמר מהר יותר וברמה גבוהה יותר.",
-        en: "I'm a content creator and creative with a **B.Sc. in Computer Science** and a **graphic design course at Studio B6** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code. On top of that I bring in **AI tools (Claude, ChatGPT, Higgsfield)** to turn an idea into a finished piece faster and at a higher level.",
+        he: "אני יוצרת תוכן וקריאייטיב עם **תואר B.Sc. במדעי המחשב** ועם **קורס עיצוב גרפי בסטודיו B6** — מה שאומר שאני לא רק יודעת מה נראה טוב, אלא גם מבינה מה קורה מאחורי הקלעים: אלגוריתמים, פלטפורמות וקוד. לכל זה אני משלבת **כלי AI (Claude, ChatGPT, Higgsfield)** — כדי להפוך רעיון לתוצר מוגמר מהר יותר וברמה גבוהה ומדויקת יותר.",
+        en: "I'm a content creator and creative with a **B.Sc. in Computer Science** and a **graphic design course at Studio B6** — so I don't just know what looks good, I understand what happens behind the scenes: algorithms, platforms and code. On top of that I bring in **AI tools (Claude, ChatGPT, Higgsfield)** to turn an idea into a finished piece faster, at a higher and more precise level.",
       },
       {
         he: "בעברי **קצינת חינוך בצה״ל**: **פיתחתי אסטרטגיות לקידום ההכנה לצה״ל בבתי הספר, וקידמתי אותן בפגישות עם ראשי ערים ומחלקות בעיריות** בערי אזור המרכז. שם למדתי להוביל אנשים, להציג רעיון מול מקבלי החלטות, להפוך צורך לתוכנית ברורה ולנהל תהליך מהרעיון ועד הביצוע.",
