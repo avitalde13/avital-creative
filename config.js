@@ -36,8 +36,8 @@ window.SITE_CONFIG = {
     eyebrow: { he: "היי, אני", en: "Hi, I'm" },
     cvLabel: { he: "לקורות החיים שלי", en: "My CV" }, // הכפתור בראש העמוד שמוביל ל־cv.html
     tagline: {
-      he: "Social Media Creative | עורכת וידאו | בניית אתרים ותוכן בעזרת AI",
-      en: "Social Media Creative | Video Editor | AI-powered Websites & Content",
+      he: "יוצרת תוכן ועורכת וידאו | סושיאל וטרנדים | קופירייטינג וקריאייטיב",
+      en: "Content Creator & Video Editor | Social & Trends | Copywriting & Creative",
     },
     line: {
       he: "מחברת בין יצירתיות לטכנולוגיה – קריאייטיב עם מוח של מתכנתת",
