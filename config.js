@@ -123,8 +123,8 @@ window.SITE_CONFIG = {
         tint: "blush",
         title: { he: "תוכן וסושיאל", en: "Content & Social" },
         text: {
-          he: "קונספטים, הוקים, תסריטים ולוחות תוכן — אסטרטגיה שמתורגמת לתוכן שאנשים באמת עוצרים בשבילו.",
-          en: "Concepts, hooks, scripts and content calendars — strategy translated into content people actually stop for.",
+          he: "קונספטים, הוקים, תסריטים ולוחות תוכן — אסטרטגיה שמתורגמת ל**תוכן אורגני ושיווקי** שאנשים באמת עוצרים בשבילו.",
+          en: "Concepts, hooks, scripts and content calendars — strategy translated into **organic and marketing content** people actually stop for.",
         },
         tags: { he: ["קונספטים", "הוקים", "תסריטים", "לוח תוכן"], en: ["Concepts", "Hooks", "Scripts", "Calendars"] },
         examples: [
@@ -245,8 +245,8 @@ window.SITE_CONFIG = {
       brandLink: "https://www.tiktok.com/@hybrid.israel",
       title: { he: "Hybrid Israel — תוספי תזונה לכושר", en: "Hybrid Israel — fitness supplements" },
       text: {
-        he: "**שיתוף פעולה עם המותג**: יצרתי, צילמתי וערכתי בעצמי סדרת סרטוני UGC ל־Hybrid Israel — והמותג השתמש בהם **בפרסומות הממומנות שלו**. חשבתי וחיברתי את הכול מקצה לקצה: **הרעיון, העיצוב, הצילום והיצירתיות** — תוכן אותנטי שמציג את הקריאטין בתוך שגרת אימון אמיתית, בהומור ובקצב של טיקטוק.",
-        en: "I created, filmed and edited a UGC video series for Hybrid Israel — and the brand used it in its paid ads. I conceived and tied together everything end to end: the idea, the design, the shoot and the creative — authentic content showing their creatine inside a real workout routine, with humor and TikTok pacing.",
+        he: "**שיתוף פעולה עם המותג**: יצרתי, צילמתי וערכתי בעצמי **תוכן שיווקי** – סדרת סרטוני UGC ל־Hybrid Israel — והמותג השתמש בהם **בפרסומות הממומנות שלו**. חשבתי וחיברתי את הכול מקצה לקצה: **הרעיון, העיצוב, הצילום והיצירתיות** — תוכן אותנטי שמציג את הקריאטין בתוך שגרת אימון אמיתית, בהומור ובקצב של טיקטוק.",
+        en: "I created, filmed and edited **marketing content** — a UGC video series for Hybrid Israel — and the brand used it in its paid ads. I conceived and tied together everything end to end: the idea, the design, the shoot and the creative — authentic content showing their creatine inside a real workout routine, with humor and TikTok pacing.",
       },
       tags: { he: ["UGC", "רעיון וקונספט", "עיצוב", "צילום", "עריכה", "פרסומות ממומנות"], en: ["UGC", "Idea & concept", "Design", "Shoot", "Edit", "Paid ads"] },
       videos: [
